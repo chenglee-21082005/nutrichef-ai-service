@@ -1,0 +1,1627 @@
+{
+  "version": "3.0.0",
+  "description": "Ánh xạ 72 lớp nguyên liệu tiếng Việt sang Open Images, từ khóa ảnh nguyên liệu sống (Bing/Wikimedia/Openverse), CLIP semantic prompts và negative_prompts chống lẫn món chín",
+  "sources": [
+    {
+      "id": 0,
+      "slug": "thit_ga_uc",
+      "name_vi": "Thịt gà ức",
+      "openimages_classes": [],
+      "wikimedia_queries": ["raw chicken breast fillet", "uncooked boneless chicken breast"],
+      "openverse_queries": ["raw chicken breast fillet"],
+      "bing_queries": [
+        "raw chicken breast fillet isolated white background",
+        "fresh uncooked boneless skinless chicken breast cutting board",
+        "raw pink chicken breast meat butcher",
+        "ức gà phi lê tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked pale pink chicken breast fillet meat on a cutting board or white background",
+        "raw boneless skinless chicken breast meat before cooking"
+      ],
+      "negative_prompts": [
+        "cooked grilled roasted or fried chicken breast with brown crust or herbs",
+        "a live chicken bird with feathers"
+      ],
+      "external_aliases": ["chicken", "chicken breast", "chicken_breast", "raw chicken", "poultry", "thit ga", "uc ga"]
+    },
+    {
+      "id": 1,
+      "slug": "thit_bo_nac",
+      "name_vi": "Thịt bò nạc",
+      "openimages_classes": [],
+      "wikimedia_queries": ["raw beef steak cut", "fresh uncooked lean beef meat"],
+      "openverse_queries": ["raw lean beef meat"],
+      "bing_queries": [
+        "raw lean red beef meat cut isolated white background",
+        "fresh uncooked dark red beef tenderloin sirloin cutting board",
+        "raw red beef steak meat butcher",
+        "thịt bò nạc đỏ tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked dark red lean beef meat cut or beef tenderloin steak",
+        "raw deep red beef meat without thick white pork skin layers"
+      ],
+      "negative_prompts": [
+        "cooked grilled seared beef steak or beef stew in a bowl",
+        "pale pink pork belly slab with thick white skin and layered white fat"
+      ],
+      "external_aliases": ["beef", "raw beef", "beef steak", "meat beef", "thit bo", "thit bo nac"]
+    },
+    {
+      "id": 2,
+      "slug": "thit_heo_ba_chi",
+      "name_vi": "Thịt heo ba chỉ",
+      "openimages_classes": [],
+      "wikimedia_queries": ["raw pork belly slab", "uncooked pork belly meat"],
+      "openverse_queries": ["raw pork belly meat"],
+      "bing_queries": [
+        "raw pork belly slab thick fat layers isolated",
+        "fresh uncooked pork belly cut cutting board",
+        "raw samgyeopsal pork belly slices butcher",
+        "thịt heo ba chỉ tươi sống nguyên tảng"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked pale pink pork belly slab with thick alternating white fat layers and rind",
+        "raw layered pork belly block with white fat and pink meat"
+      ],
+      "negative_prompts": [
+        "braised caramelized roasted crispy or grilled pork belly dish",
+        "dark red lean beef meat without white fat layers"
+      ],
+      "external_aliases": ["pork", "pork belly", "raw pork", "pig meat", "thit heo", "thit lon", "ba chi"]
+    },
+    {
+      "id": 3,
+      "slug": "ca_hoi",
+      "name_vi": "Cá hồi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["raw salmon fillet orange", "fresh uncooked salmon steak"],
+      "openverse_queries": ["raw salmon fillet"],
+      "bing_queries": [
+        "fresh raw orange salmon fillet isolated white background",
+        "uncooked atlantic salmon fillet with white fat lines cutting board",
+        "raw salmon fillet steaks on ice",
+        "cá hồi phi lê tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked bright orange salmon fish fillet with white marbling lines",
+        "raw orange salmon fillet slice on cutting board or ice"
+      ],
+      "negative_prompts": [
+        "cooked pan-seared baked or grilled salmon dish with lemon and sauce",
+        "sushi rolls or sashimi platter served in restaurant"
+      ],
+      "external_aliases": ["salmon", "raw salmon", "salmon fillet", "ca hoi"]
+    },
+    {
+      "id": 4,
+      "slug": "ca_thu",
+      "name_vi": "Cá thu",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw mackerel fish market ice", "raw mackerel steaks slices"],
+      "openverse_queries": ["fresh raw mackerel fish"],
+      "bing_queries": [
+        "fresh raw whole silver mackerel fish on ice market",
+        "raw king mackerel fish steaks slices cutting board",
+        "fresh uncooked mackerel fish isolated white background",
+        "cá thu tươi sống nguyên con cắt khúc"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw dead whole silver mackerel fish or raw fish steaks on ice or cutting board",
+        "uncooked silver-blue mackerel fish for cooking"
+      ],
+      "negative_prompts": [
+        "live fish swimming underwater in blue ocean or aquarium",
+        "fried grilled braised or cooked mackerel fish dish on plate"
+      ],
+      "external_aliases": ["fish", "mackerel", "whole fish", "raw fish", "ca thu", "ca"]
+    },
+    {
+      "id": 5,
+      "slug": "tom_su",
+      "name_vi": "Tôm sú",
+      "openimages_classes": ["Shrimp"],
+      "wikimedia_queries": ["raw black tiger prawns ice", "fresh raw uncooked shrimp"],
+      "openverse_queries": ["raw tiger prawns"],
+      "bing_queries": [
+        "fresh raw uncooked grey tiger prawns on ice",
+        "raw whole uncooked shrimp seafood isolated white background",
+        "fresh raw black tiger shrimp market",
+        "tôm sú tươi sống nguyên con trên đá"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked grey or dark striped tiger prawns and shrimp with shells on ice or table",
+        "raw uncooked whole shrimp seafood before cooking"
+      ],
+      "negative_prompts": [
+        "cooked bright orange boiled fried or grilled shrimp dish with sauce",
+        "shrimp noodle soup or salad bowl"
+      ],
+      "external_aliases": ["shrimp", "prawn", "tiger prawn", "prawns", "tom", "tom su"]
+    },
+    {
+      "id": 6,
+      "slug": "muc",
+      "name_vi": "Mực",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw squid fish market ice", "raw white squid tubes"],
+      "openverse_queries": ["raw fresh squid seafood"],
+      "bing_queries": [
+        "fresh raw whole white squid on ice fish market",
+        "raw uncooked cleaned white squid tubes isolated white background",
+        "fresh raw squid calamari body cutting board",
+        "mực ống tươi sống chưa chế biến"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked whole white squid with elongated torpedo body and side fins on ice or cutting board",
+        "raw cleaned white squid tubes and rings for cooking"
+      ],
+      "negative_prompts": [
+        "an octopus with round bulbous head and curled tentacles covered in large suction cups",
+        "deep fried calamari rings or grilled squid skewers cooked dish",
+        "underwater squid or octopus swimming in ocean"
+      ],
+      "external_aliases": ["squid", "calamari", "cuttlefish", "muc"]
+    },
+    {
+      "id": 7,
+      "slug": "trung",
+      "name_vi": "Trứng",
+      "openimages_classes": ["Egg (Food)"],
+      "wikimedia_queries": ["whole raw chicken eggs carton", "brown and white chicken eggs"],
+      "openverse_queries": ["raw chicken eggs"],
+      "bing_queries": [
+        "fresh whole raw brown chicken eggs isolated white background",
+        "raw chicken eggs in cardboard carton",
+        "whole brown and white chicken eggs on wooden table",
+        "trứng gà tươi nguyên vỏ"
+      ],
+      "clip_prompts": [
+        "a photo of whole uncracked raw brown or white chicken eggs in shells",
+        "fresh raw chicken eggs in a carton or basket"
+      ],
+      "negative_prompts": [
+        "cooked fried sunny side up egg, omelet, or peeled boiled egg dish",
+        "easter painted decorative eggs"
+      ],
+      "external_aliases": ["egg", "eggs", "egg (food)", "chicken egg", "trung", "trung ga"]
+    },
+    {
+      "id": 8,
+      "slug": "dau_phu",
+      "name_vi": "Đậu phụ",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw white tofu block", "uncooked white tofu cubes"],
+      "openverse_queries": ["raw white tofu block"],
+      "bing_queries": [
+        "fresh raw white tofu block on wooden cutting board",
+        "uncooked white firm tofu cubes on dark plate",
+        "raw silken white bean curd tofu blocks kitchen",
+        "đậu phụ trắng sống nguyên bìa"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw uncooked white rectangular tofu bean curd blocks or white tofu cubes on a board or plate",
+        "plain raw white tofu blocks before frying or cooking"
+      ],
+      "negative_prompts": [
+        "golden brown deep-fried tofu or crispy fried tofu pieces",
+        "mapo tofu in red chili sauce or miso soup with tofu"
+      ],
+      "external_aliases": ["tofu", "bean curd", "dau phu", "dau hu"]
+    },
+    {
+      "id": 9,
+      "slug": "banh_mi",
+      "name_vi": "Bánh mì",
+      "openimages_classes": ["Bread"],
+      "wikimedia_queries": ["plain french baguette bread loaf", "crusty bread loaves bakery"],
+      "openverse_queries": ["plain baguette bread loaf"],
+      "bing_queries": [
+        "plain uncut crusty french baguette bread loaf isolated",
+        "plain vietnamese banh mi bread loaves without filling",
+        "fresh baked plain crusty bread loaves wooden board",
+        "ổ bánh mì không vỏ giòn"
+      ],
+      "clip_prompts": [
+        "a photo of plain uncut golden crusty baguette bread loaves on a wooden board or white background",
+        "fresh baked plain bread loaves without meat, vegetables, or sandwich filling"
+      ],
+      "negative_prompts": [
+        "stuffed banh mi sandwich filled with meat, pate, herbs, and pickled carrots",
+        "sweet cake, pastry, croissant, or burger"
+      ],
+      "external_aliases": ["bread", "baguette", "loaf", "sandwich", "banh mi"]
+    },
+    {
+      "id": 10,
+      "slug": "bun_tuoi",
+      "name_vi": "Bún tươi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["plain white rice vermicelli noodles", "fresh rice noodles bundle"],
+      "openverse_queries": ["white rice vermicelli noodles"],
+      "bing_queries": [
+        "fresh plain white rice vermicelli noodles coiled on bamboo basket",
+        "raw plain white rice noodles bun tuoi on plate no broth",
+        "fresh white vermicelli rice noodles bundle isolated",
+        "bún tươi sợi trắng trong rổ"
+      ],
+      "clip_prompts": [
+        "a photo of plain fresh white rice vermicelli noodles coiled on a plate or bamboo basket without broth or meat",
+        "raw white thin rice noodles bundle for cooking"
+      ],
+      "negative_prompts": [
+        "vietnamese pho or bun bo hue noodle soup bowl with broth, meat, and green herbs",
+        "stir-fried noodles with sauce and vegetables"
+      ],
+      "external_aliases": ["rice vermicelli", "rice noodles", "vermicelli", "noodles", "bun tuoi", "bun"]
+    },
+    {
+      "id": 11,
+      "slug": "ngo",
+      "name_vi": "Ngô",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh yellow sweet corn cob", "raw sweet corn ear"],
+      "openverse_queries": ["fresh sweet corn cob"],
+      "bing_queries": [
+        "fresh raw yellow sweet corn on the cob isolated white background",
+        "harvested yellow sweet corn cobs with green husks table",
+        "bắp ngô ngọt vàng tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw yellow sweet corn on the cob with kernels",
+        "harvested yellow sweet corn ears on table"
+      ],
+      "negative_prompts": [
+        "grilled charred corn on skewers or buttered corn dish",
+        "tall cornfield crop farm outdoors"
+      ],
+      "external_aliases": ["corn", "sweet corn", "maize", "sweetcorn", "ngo", "bap"]
+    },
+    {
+      "id": 12,
+      "slug": "khoai_tay",
+      "name_vi": "Khoai tây",
+      "openimages_classes": ["Potato"],
+      "wikimedia_queries": ["raw brown potatoes pile", "fresh whole potato tubers"],
+      "openverse_queries": ["raw whole potatoes"],
+      "bing_queries": [
+        "fresh raw whole brown potatoes isolated white background",
+        "harvested raw yellow potato tubers on wooden table",
+        "pile of fresh unpeeled raw potatoes",
+        "củ khoai tây tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole unpeeled raw brown or yellow potato tubers",
+        "raw uncooked potatoes on a table or white background"
+      ],
+      "negative_prompts": [
+        "french fries, roasted potato wedges, mashed potatoes, or potato soup",
+        "potato plants growing in dirt farm"
+      ],
+      "external_aliases": ["potato", "potatoes", "khoai tay"]
+    },
+    {
+      "id": 13,
+      "slug": "khoai_lang",
+      "name_vi": "Khoai lang",
+      "openimages_classes": [],
+      "wikimedia_queries": ["harvested raw sweet potato tubers", "purple sweet potato roots"],
+      "openverse_queries": ["raw sweet potato tubers"],
+      "bing_queries": [
+        "fresh harvested raw whole sweet potato tubers isolated white background",
+        "raw purple and orange sweet potatoes on wooden board",
+        "uncooked sweet potato roots market",
+        "củ khoai lang tím vàng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of harvested raw whole orange or purple-skinned sweet potato root tubers on a table or white background",
+        "uncooked sweet potato roots without green vines"
+      ],
+      "negative_prompts": [
+        "sweet potato leafy green vines growing outdoors in farm soil",
+        "baked roasted sweet potato fries or mashed dish"
+      ],
+      "external_aliases": ["sweet potato", "sweet_potato", "sweetpotato", "yam", "khoai lang"]
+    },
+    {
+      "id": 14,
+      "slug": "ca_rot",
+      "name_vi": "Cà rốt",
+      "openimages_classes": ["Carrot"],
+      "wikimedia_queries": ["fresh orange carrots bunch", "raw whole carrots"],
+      "openverse_queries": ["fresh raw carrots"],
+      "bing_queries": [
+        "fresh raw whole orange carrots isolated white background",
+        "harvested orange carrots bunch on wooden board",
+        "củ cà rốt tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw whole orange carrots on a table or white background",
+        "uncooked orange carrot roots"
+      ],
+      "negative_prompts": [
+        "carrot cake, carrot soup, or cooked glazed carrots"
+      ],
+      "external_aliases": ["carrot", "carrots", "ca rot"]
+    },
+    {
+      "id": 15,
+      "slug": "ca_chua",
+      "name_vi": "Cà chua",
+      "openimages_classes": ["Tomato"],
+      "wikimedia_queries": ["fresh whole red tomatoes", "ripe red tomatoes table"],
+      "openverse_queries": ["fresh red tomatoes"],
+      "bing_queries": [
+        "fresh whole ripe red tomatoes isolated white background",
+        "raw glossy red tomatoes with green calyx on wooden board",
+        "fresh red tomatoes pile kitchen",
+        "quả cà chua đỏ tươi nguyên quả"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole ripe red tomatoes on a table or white background",
+        "raw glossy red tomato fruits before cooking"
+      ],
+      "negative_prompts": [
+        "tomato soup, pasta tomato sauce, ketchup, or cooked tomato dish"
+      ],
+      "external_aliases": ["tomato", "tomatoes", "cherry tomato", "ca chua"]
+    },
+    {
+      "id": 16,
+      "slug": "rau_muong",
+      "name_vi": "Rau muống",
+      "openimages_classes": [],
+      "wikimedia_queries": ["water spinach vegetable bundle", "Ipomoea aquatica bunch market"],
+      "openverse_queries": ["water spinach vegetable bunch"],
+      "bing_queries": [
+        "fresh harvested green water spinach bunch on wooden table",
+        "raw ong choy morning glory vegetable bundle isolated white background",
+        "raw green water spinach stems and leaves kitchen",
+        "bó rau muống xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a close-up photo of a harvested raw green water spinach bunch with hollow stems and narrow pointed leaves on a table or basket",
+        "fresh cut raw morning glory vegetable bundle before cooking"
+      ],
+      "negative_prompts": [
+        "stir-fried cooked water spinach with garlic on a plate",
+        "wild aquatic plants growing outdoors in a pond or dirt field"
+      ],
+      "external_aliases": ["water spinach", "morning glory", "ong choy", "rau muong"]
+    },
+    {
+      "id": 17,
+      "slug": "sup_lo",
+      "name_vi": "Súp lơ",
+      "openimages_classes": ["Broccoli"],
+      "wikimedia_queries": ["fresh raw green broccoli head", "broccoli florets raw"],
+      "openverse_queries": ["fresh raw broccoli"],
+      "bing_queries": [
+        "fresh raw green broccoli head isolated white background",
+        "raw broccoli vegetable on cutting board",
+        "súp lơ xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw green broccoli head or raw broccoli florets",
+        "uncooked green broccoli vegetable"
+      ],
+      "negative_prompts": [
+        "cooked steamed stir-fried broccoli dish or broccoli soup"
+      ],
+      "external_aliases": ["broccoli", "cauliflower", "sup lo", "sup lo xanh", "bong cai"]
+    },
+    {
+      "id": 18,
+      "slug": "cai_thia",
+      "name_vi": "Cải thìa",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh baby bok choy vegetable", "harvested pak choi table"],
+      "openverse_queries": ["fresh baby bok choy"],
+      "bing_queries": [
+        "fresh raw baby bok choy isolated white background",
+        "harvested raw pak choi vegetable on wooden cutting board",
+        "fresh green baby bok choy heads kitchen",
+        "rau cải thìa tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh harvested raw baby bok choy or pak choi with pale green spoon-shaped stalks and dark green leaves",
+        "uncooked bok choy vegetable heads on a board or white background"
+      ],
+      "negative_prompts": [
+        "stir-fried cooked bok choy in oyster sauce on a plate",
+        "plants growing outdoors in garden soil or farm rows"
+      ],
+      "external_aliases": ["bok choy", "pak choi", "bok_choy", "cai thia"]
+    },
+    {
+      "id": 19,
+      "slug": "bap_cai",
+      "name_vi": "Bắp cải",
+      "openimages_classes": ["Cabbage"],
+      "wikimedia_queries": ["fresh whole green cabbage head", "raw green cabbage"],
+      "openverse_queries": ["fresh green cabbage"],
+      "bing_queries": [
+        "fresh whole green cabbage head isolated white background",
+        "raw round green cabbage vegetable on cutting board",
+        "bắp cải xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh whole raw round green or purple cabbage head",
+        "uncooked leafy cabbage head on table"
+      ],
+      "negative_prompts": [
+        "coleslaw salad, kimchi, or cooked stir-fried cabbage dish"
+      ],
+      "external_aliases": ["cabbage", "green cabbage", "napa cabbage", "bap cai"]
+    },
+    {
+      "id": 20,
+      "slug": "xa_lach",
+      "name_vi": "Xà lách",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh whole green lettuce head", "raw romaine lettuce leaves"],
+      "openverse_queries": ["fresh green lettuce head"],
+      "bing_queries": [
+        "fresh whole raw green lettuce head isolated white background",
+        "raw crisp green romaine lettuce on wooden cutting board",
+        "fresh green leaf lettuce vegetable kitchen",
+        "cây rau xà lách xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh whole raw crisp green lettuce head or raw green lettuce leaves on a table or white background",
+        "uncooked leafy green lettuce vegetable"
+      ],
+      "negative_prompts": [
+        "mixed salad bowl with tomatoes, dressing, meat, or croutons",
+        "outdoor lettuce farm field rows in dirt"
+      ],
+      "external_aliases": ["lettuce", "romaine lettuce", "iceberg lettuce", "xa lach", "rau xa lach"]
+    },
+    {
+      "id": 21,
+      "slug": "hanh_tay",
+      "name_vi": "Hành tây",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh whole yellow onion bulbs", "raw red onion bulbs"],
+      "openverse_queries": ["fresh yellow onion bulbs"],
+      "bing_queries": [
+        "fresh whole raw yellow onions isolated white background",
+        "raw yellow and red onion bulbs on wooden cutting board",
+        "củ hành tây tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole raw yellow or red onion bulbs with dry papery skin",
+        "raw uncut onion vegetable on table"
+      ],
+      "negative_prompts": [
+        "fried onion rings, caramelized onions, or french onion soup"
+      ],
+      "external_aliases": ["onion", "onions", "red onion", "yellow onion", "hanh tay"]
+    },
+    {
+      "id": 22,
+      "slug": "hanh_la",
+      "name_vi": "Hành lá",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green onions scallions bunch", "spring onion stalks table"],
+      "openverse_queries": ["fresh green onions scallions"],
+      "bing_queries": [
+        "fresh raw green onions scallions tied bunch isolated white background",
+        "harvested whole spring onions with white bulbs on wooden cutting board",
+        "fresh green scallion stalks kitchen",
+        "bó hành lá tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh harvested bunch of raw green onions or scallions with long hollow green stalks and white bulb ends on a board",
+        "uncooked spring onion bunch for cooking"
+      ],
+      "negative_prompts": [
+        "soup or fried rice garnished with chopped green onions",
+        "wild green grass growing in garden soil"
+      ],
+      "external_aliases": ["green onion", "spring onion", "scallion", "scallions", "chives", "hanh la"]
+    },
+    {
+      "id": 23,
+      "slug": "dua_chuot",
+      "name_vi": "Dưa chuột",
+      "openimages_classes": ["Cucumber"],
+      "wikimedia_queries": ["fresh whole green cucumbers", "raw green cucumber slices"],
+      "openverse_queries": ["fresh green cucumbers"],
+      "bing_queries": [
+        "fresh whole green cucumbers isolated white background",
+        "raw crisp green cucumbers on wooden cutting board",
+        "fresh green garden cucumbers pile",
+        "quả dưa chuột dưa leo tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole raw crisp green cucumbers on a table or white background",
+        "uncooked green cucumber vegetable with smooth slightly speckled skin"
+      ],
+      "negative_prompts": [
+        "a dark green zucchini or courgette squash with thick woody stem or yellow blossom",
+        "pickled cucumbers in a glass jar or cucumber salad dish"
+      ],
+      "external_aliases": ["cucumber", "cucumbers", "dua chuot", "dua leo"]
+    },
+    {
+      "id": 24,
+      "slug": "ca_tim",
+      "name_vi": "Cà tím",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh whole purple eggplant aubergine", "raw glossy purple eggplants"],
+      "openverse_queries": ["fresh purple eggplant"],
+      "bing_queries": [
+        "fresh whole glossy purple eggplants isolated white background",
+        "raw purple aubergine eggplant on wooden cutting board",
+        "quả cà tím tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole raw glossy dark purple eggplants or aubergines with green stem on a table or white background",
+        "uncooked purple eggplant vegetable"
+      ],
+      "negative_prompts": [
+        "grilled roasted or stir-fried eggplant dish with sauce",
+        "eggplant plant growing outdoors in soil"
+      ],
+      "external_aliases": ["eggplant", "aubergine", "brinjal", "ca tim"]
+    },
+    {
+      "id": 25,
+      "slug": "bi_ngo",
+      "name_vi": "Bí ngô",
+      "openimages_classes": ["Pumpkin"],
+      "wikimedia_queries": ["fresh whole uncarved orange pumpkin", "raw kabocha pumpkin squash"],
+      "openverse_queries": ["fresh whole pumpkin vegetable"],
+      "bing_queries": [
+        "fresh whole uncarved orange pumpkin isolated white background",
+        "raw culinary pumpkin squash on wooden kitchen table",
+        "fresh whole orange and kabocha pumpkin vegetable",
+        "quả bí ngô bí đỏ tươi nguyên quả"
+      ],
+      "clip_prompts": [
+        "a photo of an uncarved fresh whole raw round ribbed orange or green culinary pumpkin squash on a table",
+        "raw whole pumpkin vegetable for cooking without any carved face"
+      ],
+      "negative_prompts": [
+        "carved Halloween jack-o-lantern pumpkin face or glowing Halloween decoration",
+        "pumpkin soup or pumpkin pie dessert"
+      ],
+      "external_aliases": ["pumpkin", "squash", "butternut squash", "bi ngo", "bi do"]
+    },
+    {
+      "id": 26,
+      "slug": "muop_dang",
+      "name_vi": "Mướp đắng",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh green bitter melon gourd table", "raw Momordica charantia fruit"],
+      "openverse_queries": ["fresh green bitter melon"],
+      "bing_queries": [
+        "fresh raw bumpy green bitter melon gourd isolated white background",
+        "harvested green bitter gourd karela on wooden cutting board",
+        "fresh green karela bitter gourd vegetable pile",
+        "fresh goya bitter melon sliced and whole",
+        "raw Momordica charantia bitter gourd market",
+        "quả mướp đắng khổ qua xanh tươi sống",
+        "trái khổ qua xanh tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw elongated bumpy warty green bitter melon, bitter gourd, karela, or goya on a table or white background",
+        "harvested raw green bitter gourd karela vegetable whole or sliced for cooking"
+      ],
+      "negative_prompts": [
+        "smooth green zucchini or smooth cucumber without bumpy ridges",
+        "bitter melon vine leaves growing outdoors in garden",
+        "cooked stuffed bitter melon soup or stir-fry dish"
+      ],
+      "external_aliases": ["bitter melon", "bitter gourd", "karela", "muop dang", "kho qua"]
+    },
+    {
+      "id": 27,
+      "slug": "gia_do",
+      "name_vi": "Giá đỗ",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw mung bean sprouts", "white bean sprouts pile"],
+      "openverse_queries": ["fresh mung bean sprouts"],
+      "bing_queries": [
+        "fresh raw white mung bean sprouts pile isolated white background",
+        "uncooked crisp white bean sprouts on wooden table or basket",
+        "fresh raw mung bean sprouts bowl kitchen",
+        "giá đỗ trắng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a pile of fresh raw crisp white mung bean sprouts with small yellow bean heads",
+        "uncooked white bean sprouts on a plate or basket"
+      ],
+      "negative_prompts": [
+        "stir-fried cooked bean sprouts with sauce or noodle soup bowl"
+      ],
+      "external_aliases": ["bean sprouts", "mung bean sprouts", "sprouts", "gia do"]
+    },
+    {
+      "id": 28,
+      "slug": "nam_kim_cham",
+      "name_vi": "Nấm kim châm",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh white enoki mushrooms bundle", "raw enokitake mushrooms"],
+      "openverse_queries": ["white enoki mushrooms"],
+      "bing_queries": [
+        "fresh raw white enoki mushrooms bunch isolated white background",
+        "raw white enokitake mushrooms bundle with long thin stems cutting board",
+        "fresh white enoki mushroom cluster kitchen",
+        "nấm kim châm trắng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw bundle of pure white enoki mushrooms with very long slender thin white stems and tiny pin-sized caps",
+        "raw white enokitake mushroom cluster on a cutting board or white background"
+      ],
+      "negative_prompts": [
+        "wild forest mushrooms or orange red toadstools growing on moss, soil, or tree bark",
+        "brown shiitake, button, cremini, oyster, or portobello mushrooms with wide caps",
+        "cooked hotpot soup or stir-fried mushrooms"
+      ],
+      "external_aliases": ["enoki", "enoki mushroom", "enokitake", "nam kim cham"]
+    },
+    {
+      "id": 29,
+      "slug": "toi",
+      "name_vi": "Tỏi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh dry white garlic bulbs", "whole white garlic cloves table"],
+      "openverse_queries": ["fresh white garlic bulb"],
+      "bing_queries": [
+        "fresh dry whole white garlic bulbs isolated white background",
+        "raw white garlic heads and cloves on wooden cutting board",
+        "củ tỏi khô trắng tươi"
+      ],
+      "clip_prompts": [
+        "a close-up photo of harvested dry whole white garlic bulbs and peeled cloves on a table or white background",
+        "raw white garlic heads without green grass"
+      ],
+      "negative_prompts": [
+        "garlic green plants growing outdoors in dirt soil",
+        "roasted browned garlic or cooked garlic dish"
+      ],
+      "external_aliases": ["garlic", "garlic bulb", "garlic clove", "toi"]
+    },
+    {
+      "id": 30,
+      "slug": "ot",
+      "name_vi": "Ớt",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh red chili peppers table", "raw red green chili peppers"],
+      "openverse_queries": ["fresh red chili pepper"],
+      "bing_queries": [
+        "fresh raw red slender chili peppers isolated white background",
+        "fresh bird eye red chili peppers on wooden cutting board",
+        "fresh green and red hot chili peppers market",
+        "quả ớt hiểm đỏ tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole raw thin slender spicy red or green chili peppers on a table or white background",
+        "uncooked skinny red hot chili peppers"
+      ],
+      "negative_prompts": [
+        "large blocky thick bell pepper or sweet capsicum",
+        "chili sauce bottle, dried chili powder, or spicy stew dish"
+      ],
+      "external_aliases": ["chili", "chili pepper", "chilli", "red chili", "hot pepper", "bird eye chili", "ot", "ot do", "ot xanh", "ot hiem"]
+    },
+    {
+      "id": 31,
+      "slug": "gung",
+      "name_vi": "Gừng",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw ginger root rhizome", "whole unpeeled ginger root"],
+      "openverse_queries": ["fresh raw ginger root"],
+      "bing_queries": [
+        "fresh raw unpeeled brown ginger root isolated white background",
+        "whole raw ginger root rhizomes on wooden cutting board",
+        "củ gừng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw unpeeled light brown knobby ginger root rhizomes on a table or white background",
+        "uncooked raw ginger root without sugar or pastries"
+      ],
+      "negative_prompts": [
+        "pickled pink sushi ginger, ginger tea cup, or gingerbread cookies",
+        "ginger green plant growing in garden soil"
+      ],
+      "external_aliases": ["ginger", "ginger root", "gung"]
+    },
+    {
+      "id": 32,
+      "slug": "sa_tuoi",
+      "name_vi": "Sả tươi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh cut lemongrass stalks bundle", "raw lemongrass stems table"],
+      "openverse_queries": ["fresh lemongrass stalks"],
+      "bing_queries": [
+        "fresh harvested cut lemongrass stalks bundle isolated white background",
+        "raw pale green lemongrass stems on wooden cutting board",
+        "fresh cut lemongrass sticks tied kitchen",
+        "bó củ sả tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of harvested cut raw pale green and white lemongrass stalks tied in a bundle on a cutting board or white background",
+        "fresh cut lemongrass stems for cooking"
+      ],
+      "negative_prompts": [
+        "tall wild green lemongrass bush growing outdoors in soil",
+        "lemongrass tea glass or cooked soup dish"
+      ],
+      "external_aliases": ["lemongrass", "lemon grass", "sa", "sa tuoi"]
+    },
+    {
+      "id": 33,
+      "slug": "chanh",
+      "name_vi": "Chanh",
+      "openimages_classes": ["Lemon"],
+      "wikimedia_queries": ["fresh whole green limes", "fresh yellow lemons fruit"],
+      "openverse_queries": ["fresh green limes"],
+      "bing_queries": [
+        "fresh whole green limes isolated white background",
+        "fresh green limes and yellow lemons on wooden cutting board",
+        "quả chanh xanh tươi nguyên quả"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole or halved green limes or yellow citrus lemons on a table or white background",
+        "raw citrus lime or lemon fruit"
+      ],
+      "negative_prompts": [
+        "lemonade drink glass, lime pie, or citrus tree outdoors"
+      ],
+      "external_aliases": ["lime", "lemon", "limes", "lemons", "chanh"]
+    },
+    {
+      "id": 34,
+      "slug": "tao",
+      "name_vi": "Táo",
+      "openimages_classes": ["Apple"],
+      "wikimedia_queries": ["fresh whole red apples", "ripe apples fruit"],
+      "openverse_queries": ["fresh red apple"],
+      "bing_queries": [
+        "fresh whole red and green apples isolated white background",
+        "ripe whole apples on wooden table",
+        "quả táo tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole red or green apples",
+        "ripe apple fruit on table"
+      ],
+      "negative_prompts": [
+        "apple pie dessert, apple juice glass, or apple orchard trees"
+      ],
+      "external_aliases": ["apple", "apples", "red apple", "green apple", "tao"]
+    },
+    {
+      "id": 35,
+      "slug": "chuoi",
+      "name_vi": "Chuối",
+      "openimages_classes": ["Banana"],
+      "wikimedia_queries": ["ripe yellow bananas bunch", "fresh yellow bananas"],
+      "openverse_queries": ["ripe yellow banana"],
+      "bing_queries": [
+        "fresh ripe yellow bananas bunch isolated white background",
+        "ripe yellow banana fruit on table",
+        "nải chuối chín vàng tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh ripe yellow bananas bunch",
+        "curved yellow banana fruit"
+      ],
+      "negative_prompts": [
+        "banana bread cake, banana smoothie, or banana tree outdoors"
+      ],
+      "external_aliases": ["banana", "bananas", "chuoi"]
+    },
+    {
+      "id": 36,
+      "slug": "cam",
+      "name_vi": "Cam",
+      "openimages_classes": ["Orange"],
+      "wikimedia_queries": ["fresh ripe oranges", "whole orange citrus fruit"],
+      "openverse_queries": ["fresh orange fruit"],
+      "bing_queries": [
+        "fresh ripe whole oranges isolated white background",
+        "whole and halved bright orange citrus fruit on table",
+        "quả cam tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole or halved ripe bright orange citrus fruits",
+        "fresh whole orange fruit"
+      ],
+      "negative_prompts": [
+        "orange juice glass, marmalade jar, or orange tree outdoors"
+      ],
+      "external_aliases": ["orange", "oranges", "mandarin", "tangerine", "cam"]
+    },
+    {
+      "id": 37,
+      "slug": "dua",
+      "name_vi": "Dứa",
+      "openimages_classes": ["Pineapple"],
+      "wikimedia_queries": ["fresh whole pineapple fruit", "ripe pineapple Ananas"],
+      "openverse_queries": ["fresh pineapple fruit"],
+      "bing_queries": [
+        "fresh whole pineapple fruit isolated white background",
+        "ripe whole and sliced pineapple fruit on table",
+        "quả dứa thơm tươi"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh whole spiky pineapple fruit or fresh sliced pineapple",
+        "ripe pineapple fruit"
+      ],
+      "negative_prompts": [
+        "pineapple cake, cocktail drink, or pineapple field outdoors"
+      ],
+      "external_aliases": ["pineapple", "pineapples", "dua", "thom", "khom"]
+    },
+    {
+      "id": 38,
+      "slug": "dua_hau",
+      "name_vi": "Dưa hấu",
+      "openimages_classes": ["Watermelon"],
+      "wikimedia_queries": ["fresh whole watermelon fruit", "sliced red watermelon"],
+      "openverse_queries": ["fresh watermelon"],
+      "bing_queries": [
+        "fresh whole green and sliced red watermelon isolated white background",
+        "ripe watermelon fruit on table",
+        "quả dưa hấu đỏ tươi"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh whole striped green watermelon or fresh sliced red watermelon",
+        "fresh red watermelon slices"
+      ],
+      "negative_prompts": [
+        "watermelon juice drink glass or watermelon farm field"
+      ],
+      "external_aliases": ["watermelon", "watermelons", "dua hau"]
+    },
+    {
+      "id": 39,
+      "slug": "ot_chuong",
+      "name_vi": "Ớt chuông",
+      "openimages_classes": ["Bell pepper"],
+      "wikimedia_queries": ["fresh red yellow green bell peppers", "whole sweet capsicum bell pepper"],
+      "openverse_queries": ["fresh bell pepper"],
+      "bing_queries": [
+        "fresh whole red yellow green bell peppers isolated white background",
+        "raw sweet bell pepper capsicum on wooden cutting board",
+        "quả ớt chuông đỏ vàng xanh tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole glossy blocky red yellow or green bell peppers sweet capsicum",
+        "raw sweet bell pepper vegetable on table"
+      ],
+      "negative_prompts": [
+        "thin skinny hot chili peppers or cooked stuffed bell pepper dish"
+      ],
+      "external_aliases": ["bell pepper", "bell peppers", "sweet pepper", "capsicum", "paprika pepper", "ot chuong", "ot ngot"]
+    },
+    {
+      "id": 40,
+      "slug": "bo",
+      "name_vi": "Bơ",
+      "openimages_classes": ["Avocado"],
+      "wikimedia_queries": ["fresh whole and halved avocado fruit", "ripe green avocado with pit"],
+      "openverse_queries": ["fresh avocado fruit"],
+      "bing_queries": [
+        "fresh whole and halved avocado with pit isolated white background",
+        "ripe green avocado fruit on wooden cutting board",
+        "quả bơ sáp tươi bổ đôi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole green or dark-skinned avocado fruit or halved avocado with brown pit",
+        "raw ripe avocado fruit on table"
+      ],
+      "negative_prompts": [
+        "guacamole dip bowl, avocado toast bread, or yellow dairy butter block"
+      ],
+      "external_aliases": ["avocado", "avocados", "qua bo", "bo"]
+    },
+    {
+      "id": 41,
+      "slug": "xoai",
+      "name_vi": "Xoài",
+      "openimages_classes": ["Mango"],
+      "wikimedia_queries": ["fresh ripe yellow mango fruit", "whole mangoes on table"],
+      "openverse_queries": ["fresh mango fruit"],
+      "bing_queries": [
+        "fresh ripe yellow and red mango fruit isolated white background",
+        "whole fresh mangoes on wooden table",
+        "quả xoài chín vàng tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole ripe yellow orange or red mango fruits on a table or white background",
+        "fresh mango fruit whole or sliced"
+      ],
+      "negative_prompts": [
+        "mango smoothie drink, mango sticky rice dessert, or mango tree outdoors"
+      ],
+      "external_aliases": ["mango", "mangoes", "mangos", "xoai"]
+    },
+    {
+      "id": 42,
+      "slug": "nho",
+      "name_vi": "Nho",
+      "openimages_classes": ["Grape"],
+      "wikimedia_queries": ["fresh bunch of purple red grapes", "fresh green grapes bunch table"],
+      "openverse_queries": ["fresh grapes bunch"],
+      "bing_queries": [
+        "fresh bunch of purple and green grapes isolated white background",
+        "fresh ripe grape cluster on wooden table",
+        "chùm nho tím nho xanh tươi"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh bunch cluster of purple red or green grapes on a table or white background",
+        "fresh raw grapes fruit cluster"
+      ],
+      "negative_prompts": [
+        "wine bottle, wine glass, raisins, or vineyard farm outdoors"
+      ],
+      "external_aliases": ["grape", "grapes", "grape bunch", "nho"]
+    },
+    {
+      "id": 43,
+      "slug": "dau_tay",
+      "name_vi": "Dâu tây",
+      "openimages_classes": ["Strawberry"],
+      "wikimedia_queries": ["fresh ripe red strawberries", "whole strawberries green leaves"],
+      "openverse_queries": ["fresh red strawberries"],
+      "bing_queries": [
+        "fresh ripe red strawberries with green calyx isolated white background",
+        "fresh whole strawberries on wooden table",
+        "quả dâu tây đỏ tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh ripe bright red strawberries with green leaves on a table or white background",
+        "fresh whole red strawberry berries"
+      ],
+      "negative_prompts": [
+        "strawberry cake dessert, strawberry milkshake, or jam jar"
+      ],
+      "external_aliases": ["strawberry", "strawberries", "dau tay"]
+    },
+    {
+      "id": 44,
+      "slug": "kiwi",
+      "name_vi": "Kiwi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh whole and halved green kiwi fruit", "kiwifruit Actinidia sliced"],
+      "openverse_queries": ["fresh kiwi fruit"],
+      "bing_queries": [
+        "fresh whole brown fuzzy and halved green kiwi fruit isolated white background",
+        "fresh sliced green kiwifruit on wooden cutting board",
+        "quả kiwi xanh tươi bổ đôi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh brown fuzzy whole kiwi fruit and halved bright green kiwi flesh with black seeds",
+        "raw fresh kiwifruit on table"
+      ],
+      "negative_prompts": [
+        "kiwi bird animal, kiwi juice smoothie, or fruit tart dessert"
+      ],
+      "external_aliases": ["kiwi", "kiwifruit", "kiwi fruit"]
+    },
+    {
+      "id": 45,
+      "slug": "le",
+      "name_vi": "Lê",
+      "openimages_classes": ["Pear"],
+      "wikimedia_queries": ["fresh whole green yellow pears", "ripe pear fruit table"],
+      "openverse_queries": ["fresh pear fruit"],
+      "bing_queries": [
+        "fresh whole green and yellow pears isolated white background",
+        "ripe whole pears on wooden table",
+        "quả lê tươi xanh vàng"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole green yellow or Asian round pears on a table or white background",
+        "fresh ripe pear fruit"
+      ],
+      "negative_prompts": [
+        "poached pear dessert, pear tart cake, or pear tree outdoors"
+      ],
+      "external_aliases": ["pear", "pears", "asian pear", "qua le", "le"]
+    },
+    {
+      "id": 46,
+      "slug": "dao",
+      "name_vi": "Đào",
+      "openimages_classes": ["Peach"],
+      "wikimedia_queries": ["fresh ripe fuzzy peaches fruit", "whole peach fruit table"],
+      "openverse_queries": ["fresh peach fruit"],
+      "bing_queries": [
+        "fresh ripe pink orange fuzzy peaches isolated white background",
+        "whole ripe peach fruit on wooden table",
+        "quả đào tiên chín tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh ripe velvety pink orange peaches whole or halved with pit",
+        "fresh whole peach fruit on table"
+      ],
+      "negative_prompts": [
+        "peach cobbler pie, canned peach syrup, or peach blossom tree"
+      ],
+      "external_aliases": ["peach", "peaches", "nectarine", "qua dao", "dao"]
+    },
+    {
+      "id": 47,
+      "slug": "buoi",
+      "name_vi": "Bưởi",
+      "openimages_classes": ["Grapefruit"],
+      "wikimedia_queries": ["fresh whole green pomelo fruit", "fresh grapefruit halved pink"],
+      "openverse_queries": ["fresh pomelo grapefruit"],
+      "bing_queries": [
+        "fresh whole green Vietnamese pomelo fruit isolated white background",
+        "fresh peeled pomelo citrus segments and whole grapefruit on table",
+        "quả bưởi da xanh tươi bổ múi"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh large green or yellow pomelo or halved pink grapefruit citrus fruit",
+        "fresh whole pomelo grapefruit fruit on table"
+      ],
+      "negative_prompts": [
+        "grapefruit juice cocktail glass or citrus orchard tree"
+      ],
+      "external_aliases": ["pomelo", "grapefruit", "shaddock", "buoi"]
+    },
+    {
+      "id": 48,
+      "slug": "du_du",
+      "name_vi": "Đu đủ",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh ripe halved papaya with black seeds", "whole papaya fruit"],
+      "openverse_queries": ["fresh papaya fruit"],
+      "bing_queries": [
+        "fresh ripe whole and halved orange papaya with black seeds isolated white background",
+        "fresh ripe papaya fruit on wooden cutting board",
+        "quả đu đủ chín bổ đôi hạt đen"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole or halved ripe orange papaya fruit filled with shiny black seeds",
+        "raw tropical papaya fruit on table"
+      ],
+      "negative_prompts": [
+        "green papaya salad som tum dish or papaya tree outdoors"
+      ],
+      "external_aliases": ["papaya", "papayas", "pawpaw", "du du"]
+    },
+    {
+      "id": 49,
+      "slug": "dua_trai",
+      "name_vi": "Dừa",
+      "openimages_classes": ["Coconut"],
+      "wikimedia_queries": ["fresh whole and halved brown coconut", "fresh green young coconut fruit"],
+      "openverse_queries": ["fresh coconut fruit"],
+      "bing_queries": [
+        "fresh brown coconut halved showing white flesh isolated white background",
+        "fresh green young coconuts and brown coconut on table",
+        "quả dừa tươi nguyên quả bổ đôi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole brown hairy coconut halved showing white meat or fresh green young coconut",
+        "raw fresh coconut fruit on table"
+      ],
+      "negative_prompts": [
+        "palm beach trees, coconut cocktail drink with umbrella, or coconut cake"
+      ],
+      "external_aliases": ["coconut", "coconuts", "qua dua", "dua trai", "trai dua"]
+    },
+    {
+      "id": 50,
+      "slug": "mang_tay",
+      "name_vi": "Măng tây",
+      "openimages_classes": ["Asparagus"],
+      "wikimedia_queries": ["fresh raw green asparagus spears bunch", "uncooked green asparagus"],
+      "openverse_queries": ["fresh raw asparagus"],
+      "bing_queries": [
+        "fresh raw green asparagus spears bunch isolated white background",
+        "uncooked green asparagus stalks on wooden cutting board",
+        "bó măng tây xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh bunch of raw uncooked green asparagus spears stalks on a table or white background",
+        "raw green asparagus vegetable bundle"
+      ],
+      "negative_prompts": [
+        "grilled roasted asparagus dish on plate with sauce or lemon"
+      ],
+      "external_aliases": ["asparagus", "green asparagus", "mang tay"]
+    },
+    {
+      "id": 51,
+      "slug": "can_tay",
+      "name_vi": "Cần tây",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green celery stalks bunch", "whole fresh celery vegetable"],
+      "openverse_queries": ["fresh raw celery"],
+      "bing_queries": [
+        "fresh raw green celery stalks with leaves isolated white background",
+        "whole crisp green celery bunch on wooden cutting board",
+        "bó rau cần tây tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw crisp pale green celery stalks bunch with leaves on a table or white background",
+        "raw whole celery vegetable"
+      ],
+      "negative_prompts": [
+        "celery juice glass, celery soup bowl, or chopped salad"
+      ],
+      "external_aliases": ["celery", "celery stalk", "can tay"]
+    },
+    {
+      "id": 52,
+      "slug": "dau_bap",
+      "name_vi": "Đậu bắp",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green okra pods", "fresh lady finger okra vegetable"],
+      "openverse_queries": ["fresh green okra"],
+      "bing_queries": [
+        "fresh raw green okra pods isolated white background",
+        "fresh whole okra lady finger vegetable on wooden cutting board",
+        "quả đậu bắp xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw whole green okra pods with five-sided ridged shape on a table or white background",
+        "uncooked green okra lady finger vegetable"
+      ],
+      "negative_prompts": [
+        "fried okra dish, okra curry stew, or okra plant growing in field"
+      ],
+      "external_aliases": ["okra", "lady finger", "ladies finger", "bhindi", "dau bap"]
+    },
+    {
+      "id": 53,
+      "slug": "cu_cai",
+      "name_vi": "Củ cải",
+      "openimages_classes": ["Radish"],
+      "wikimedia_queries": ["fresh raw white daikon radish root", "fresh red radishes bunch"],
+      "openverse_queries": ["fresh white daikon radish"],
+      "bing_queries": [
+        "fresh raw white daikon radish root with green leaves isolated white background",
+        "fresh white daikon radish on wooden cutting board",
+        "củ cải trắng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw long white daikon radish root or fresh red radishes with green tops on a table",
+        "uncooked white radish daikon vegetable"
+      ],
+      "negative_prompts": [
+        "pickled radish bowl, radish soup, or farm field"
+      ],
+      "external_aliases": ["radish", "daikon", "white radish", "cu cai", "cu cai trang"]
+    },
+    {
+      "id": 54,
+      "slug": "su_hao",
+      "name_vi": "Su hào",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green kohlrabi bulb", "whole kohlrabi vegetable"],
+      "openverse_queries": ["fresh kohlrabi"],
+      "bing_queries": [
+        "fresh raw pale green kohlrabi bulb with leaves isolated white background",
+        "fresh whole green kohlrabi vegetable on wooden cutting board",
+        "fresh organic green kohlrabi bulbs market pile",
+        "raw kohlrabi vegetable whole and sliced",
+        "kohlrabi cabbage turnip green vegetable",
+        "củ su hào xanh tươi sống",
+        "củ su hào tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw round pale green or purple kohlrabi vegetable bulbs with protruding leaf stems on a table or white background",
+        "uncooked whole or sliced green kohlrabi root vegetable"
+      ],
+      "negative_prompts": [
+        "cooked kohlrabi soup or kohlrabi growing in garden dirt"
+      ],
+      "external_aliases": ["kohlrabi", "su hao"]
+    },
+    {
+      "id": 55,
+      "slug": "bi_xanh",
+      "name_vi": "Bí xanh",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw winter melon wax gourd", "whole green winter melon benincasa"],
+      "openverse_queries": ["fresh winter melon gourd"],
+      "bing_queries": [
+        "fresh raw green winter melon wax gourd whole and sliced white flesh",
+        "fresh green ash gourd winter melon on wooden table",
+        "quả bí xanh bí đao tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw large green winter melon wax gourd whole or cut showing white spongy flesh",
+        "uncooked green Vietnamese winter melon bi dao"
+      ],
+      "negative_prompts": [
+        "winter melon tea drink cup, cooked soup bowl, or orange pumpkin"
+      ],
+      "external_aliases": ["winter melon", "wax gourd", "ash gourd", "bi xanh", "bi dao"]
+    },
+    {
+      "id": 56,
+      "slug": "rau_chan_vit",
+      "name_vi": "Rau chân vịt",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw dark green spinach leaves bunch", "fresh baby spinach leaves"],
+      "openverse_queries": ["fresh raw spinach leaves"],
+      "bing_queries": [
+        "fresh raw dark green spinach leaves bunch isolated white background",
+        "fresh uncooked spinach leaves on wooden cutting board",
+        "bó rau chân vịt cải bó xôi tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw dark green oval spinach leaves bunch on a table or white background",
+        "uncooked fresh spinach leafy greens"
+      ],
+      "negative_prompts": [
+        "creamed spinach cooked dish, spinach smoothie, or spinach pie"
+      ],
+      "external_aliases": ["spinach", "baby spinach", "rau chan vit", "cai bo xoi"]
+    },
+    {
+      "id": 57,
+      "slug": "rau_den",
+      "name_vi": "Rau dền",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw red amaranth leaves vegetable", "chinese red spinach amaranth"],
+      "openverse_queries": ["fresh red amaranth leaves"],
+      "bing_queries": [
+        "fresh raw red and green amaranth leaves vegetable bunch isolated",
+        "fresh Vietnamese red spinach amaranth greens on cutting board",
+        "bó rau dền đỏ tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw bunch of red-purple and green amaranth leafy vegetable greens",
+        "uncooked Asian red spinach amaranth leaves on table"
+      ],
+      "negative_prompts": [
+        "cooked red amaranth soup bowl or amaranth grain seeds"
+      ],
+      "external_aliases": ["amaranth", "amaranth greens", "red spinach", "chinese spinach", "rau den", "rau den do"]
+    },
+    {
+      "id": 58,
+      "slug": "rau_mong_toi",
+      "name_vi": "Rau mồng tơi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw malabar spinach leaves basella", "basella alba leafy vegetable"],
+      "openverse_queries": ["fresh malabar spinach"],
+      "bing_queries": [
+        "fresh raw green malabar spinach basella alba leaves bunch",
+        "fresh Vietnamese malabar spinach leafy greens on wooden table",
+        "fresh malabar spinach poi saag green leaves vegetable",
+        "basella alba malabar vine spinach fresh harvested",
+        "ceylon spinach fresh thick green leaves kitchen",
+        "bó rau mồng tơi xanh tươi sống",
+        "rau mồng tơi tươi sạch"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw glossy thick heart-shaped dark green malabar spinach basella alba leaves and tender stems",
+        "harvested fresh malabar vine spinach poi saag leafy vegetable greens"
+      ],
+      "negative_prompts": [
+        "cooked crab malabar spinach soup bowl or outdoor garden trellis"
+      ],
+      "external_aliases": ["malabar spinach", "ceylon spinach", "basella", "rau mong toi", "mong toi"]
+    },
+    {
+      "id": 59,
+      "slug": "xuc_xich",
+      "name_vi": "Xúc xích",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw pork sausages links", "uncooked sausages butcher"],
+      "openverse_queries": ["fresh sausages links"],
+      "bing_queries": [
+        "fresh raw pork sausages links isolated white background",
+        "fresh uncooked sausage links and frankfurters on wooden cutting board",
+        "xúc xích tươi nguyên cây"
+      ],
+      "clip_prompts": [
+        "a photo of fresh whole sausage links or frankfurter sausages on a cutting board or white background",
+        "raw or packaged whole sausages"
+      ],
+      "negative_prompts": [
+        "hot dog bun sandwich with mustard, pizza, or grilled barbecue plate"
+      ],
+      "external_aliases": ["sausage", "sausages", "frankfurter", "wiener", "xuc xich"]
+    },
+    {
+      "id": 60,
+      "slug": "pho_mai",
+      "name_vi": "Phô mai",
+      "openimages_classes": ["Cheese"],
+      "wikimedia_queries": ["fresh block yellow cheddar cheese wedge", "white mozzarella cheese block"],
+      "openverse_queries": ["cheese wedge block"],
+      "bing_queries": [
+        "fresh yellow cheddar cheese wedge block isolated white background",
+        "cheese blocks and slices on wooden board",
+        "miếng phô mai vàng tươi"
+      ],
+      "clip_prompts": [
+        "a photo of a solid yellow cheddar swiss or white mozzarella cheese block wedge on a board or white background",
+        "fresh cheese wedge block ingredient"
+      ],
+      "negative_prompts": [
+        "cheesecake dessert, cheeseburger, pizza, or macaroni and cheese bowl"
+      ],
+      "external_aliases": ["cheese", "cheddar", "mozzarella", "swiss cheese", "pho mai", "pho mat"]
+    },
+    {
+      "id": 61,
+      "slug": "sup_lo_trang",
+      "name_vi": "Súp lơ trắng",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw white cauliflower head", "whole cauliflower vegetable"],
+      "openverse_queries": ["fresh white cauliflower"],
+      "bing_queries": [
+        "fresh raw whole white cauliflower head isolated white background",
+        "raw white cauliflower with green outer leaves on wooden cutting board",
+        "bông súp lơ trắng tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw whole white cauliflower head with pale green outer leaves",
+        "uncooked white cauliflower florets on table"
+      ],
+      "negative_prompts": [
+        "green broccoli head, roasted cauliflower dish, or cauliflower soup"
+      ],
+      "external_aliases": ["cauliflower", "white cauliflower", "sup lo trang", "bong cai trang"]
+    },
+    {
+      "id": 62,
+      "slug": "cai_thao",
+      "name_vi": "Cải thảo",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw whole napa cabbage chinese cabbage", "napa cabbage table"],
+      "openverse_queries": ["fresh napa cabbage"],
+      "bing_queries": [
+        "fresh raw whole napa cabbage isolated white background",
+        "fresh oblong chinese napa cabbage with white ribs on cutting board",
+        "cây cải thảo tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw elongated oblong napa chinese cabbage with crinkled pale green leaves and wide white stems",
+        "uncooked whole napa cabbage on table"
+      ],
+      "negative_prompts": [
+        "spicy red kimchi jar, round green cabbage ball, or hotpot dish"
+      ],
+      "external_aliases": ["napa cabbage", "chinese cabbage", "wombok", "cai thao"]
+    },
+    {
+      "id": 63,
+      "slug": "dau_co_ve",
+      "name_vi": "Đậu cô ve",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green beans pods pile", "french string green beans"],
+      "openverse_queries": ["fresh raw green beans"],
+      "bing_queries": [
+        "fresh raw green beans string beans isolated white background",
+        "fresh pile of raw green beans on wooden cutting board",
+        "quả đậu cô ve xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw slender green beans string beans pods on a table or white background",
+        "uncooked green bean pods vegetable"
+      ],
+      "negative_prompts": [
+        "stir fried green beans dish, green bean casserole, or dried mung bean seeds"
+      ],
+      "external_aliases": ["green beans", "green bean", "string beans", "french beans", "yardlong bean", "dau co ve", "dau ve", "dau dua"]
+    },
+    {
+      "id": 64,
+      "slug": "muop_huong",
+      "name_vi": "Mướp hương",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green luffa gourd sponge gourd", "luffa cylindrica vegetable"],
+      "openverse_queries": ["fresh luffa gourd"],
+      "bing_queries": [
+        "fresh raw smooth green luffa sponge gourd vegetable isolated",
+        "fresh green ridge gourd loofah on wooden cutting board",
+        "quả mướp hương xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw long slender green luffa sponge gourd or angled ridge gourd vegetable",
+        "uncooked Vietnamese green luffa muop huong on table"
+      ],
+      "negative_prompts": [
+        "dried bath loofah sponge, bumpy bitter melon, or cooked luffa soup"
+      ],
+      "external_aliases": ["luffa", "loofah", "sponge gourd", "ridge gourd", "angled luffa", "muop huong", "muop"]
+    },
+    {
+      "id": 65,
+      "slug": "hanh_tim",
+      "name_vi": "Hành tím",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw purple shallots bulbs", "whole red shallots table"],
+      "openverse_queries": ["fresh purple shallots"],
+      "bing_queries": [
+        "fresh raw purple red shallots bulbs isolated white background",
+        "whole Vietnamese purple shallots peeled and unpeeled on cutting board",
+        "củ hành tím khô tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw small teardrop-shaped purple-red shallots bulbs on a table or white background",
+        "raw whole red shallots spice bulbs"
+      ],
+      "negative_prompts": [
+        "crispy fried shallot flakes, large brown yellow onion, or white garlic"
+      ],
+      "external_aliases": ["shallot", "shallots", "red shallot", "purple onion", "hanh tim", "hanh kho"]
+    },
+    {
+      "id": 66,
+      "slug": "nghe",
+      "name_vi": "Nghệ",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw turmeric root rhizome orange", "sliced fresh turmeric root"],
+      "openverse_queries": ["fresh turmeric root"],
+      "bing_queries": [
+        "fresh raw turmeric root rhizome sliced bright orange inside isolated white background",
+        "fresh whole and cut orange turmeric roots on wooden board",
+        "củ nghệ tươi sống cắt lát vàng cam"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw slender turmeric root rhizomes with bright deep orange-yellow flesh when sliced",
+        "uncooked fresh turmeric root spice"
+      ],
+      "negative_prompts": [
+        "turmeric powder jar only, turmeric latte drink, or curry dish"
+      ],
+      "external_aliases": ["turmeric", "turmeric root", "fresh turmeric", "nghe", "cu nghe"]
+    },
+    {
+      "id": 67,
+      "slug": "nam_huong",
+      "name_vi": "Nấm hương",
+      "openimages_classes": ["Mushroom"],
+      "wikimedia_queries": ["fresh raw brown shiitake mushrooms", "whole shiitake mushrooms caps"],
+      "openverse_queries": ["fresh shiitake mushroom"],
+      "bing_queries": [
+        "fresh raw brown shiitake mushrooms isolated white background",
+        "fresh uncooked brown shiitake mushroom caps on wooden cutting board",
+        "nấm hương nấm đông cô tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw brown umbrella-capped shiitake or culinary mushrooms on a table or white background",
+        "uncooked fresh brown shiitake mushrooms for cooking"
+      ],
+      "negative_prompts": [
+        "long thin white enoki mushroom cluster, poisonous red toadstool in forest, or cooked mushroom soup"
+      ],
+      "external_aliases": ["shiitake", "shiitake mushroom", "mushroom", "mushrooms", "brown mushroom", "nam huong", "nam dong co"]
+    },
+    {
+      "id": 68,
+      "slug": "rau_mui",
+      "name_vi": "Rau mùi",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh raw green cilantro coriander herb bunch", "fresh coriander leaves"],
+      "openverse_queries": ["fresh cilantro coriander"],
+      "bing_queries": [
+        "fresh raw green cilantro coriander herb bunch isolated white background",
+        "fresh coriander leaves with thin stems on wooden cutting board",
+        "bó rau mùi ngò rí tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw bunch of bright green feathery serrated cilantro coriander herb leaves with thin stems",
+        "uncooked fresh coriander herb bunch on table"
+      ],
+      "negative_prompts": [
+        "coriander spice seeds, cooked soup garnished with herbs, or garden pot"
+      ],
+      "external_aliases": ["cilantro", "coriander", "fresh coriander", "chinese parsley", "rau mui", "ngo ri"]
+    },
+    {
+      "id": 69,
+      "slug": "cua_ghe",
+      "name_vi": "Cua ghẹ",
+      "openimages_classes": ["Crab"],
+      "wikimedia_queries": ["fresh raw whole blue crab seafood ice", "raw mud crab market"],
+      "openverse_queries": ["fresh raw crab seafood"],
+      "bing_queries": [
+        "fresh raw whole blue crab swimming crab on ice market",
+        "raw uncooked mud crab seafood isolated white background",
+        "con cua biển ghẹ xanh tươi sống"
+      ],
+      "clip_prompts": [
+        "a photo of a fresh raw whole sea crab blue swimming crab or mud crab on ice table or white background",
+        "raw uncooked whole crab seafood"
+      ],
+      "negative_prompts": [
+        "cooked bright orange steamed crab dish, crab soup, or live crab on beach sand"
+      ],
+      "external_aliases": ["crab", "crabs", "blue crab", "mud crab", "swimming crab", "cua", "ghe", "cua ghe"]
+    },
+    {
+      "id": 70,
+      "slug": "ngao_so",
+      "name_vi": "Ngao sò",
+      "openimages_classes": ["Oyster"],
+      "wikimedia_queries": ["fresh raw clams shells on ice", "fresh raw oysters market seafood"],
+      "openverse_queries": ["fresh raw clams oysters"],
+      "bing_queries": [
+        "fresh raw whole closed clams shellfish isolated white background",
+        "fresh raw clams and oysters on ice seafood market",
+        "ngao nghêu sò tươi sống nguyên vỏ"
+      ],
+      "clip_prompts": [
+        "a photo of fresh raw whole clams cockles or oysters in shells on ice or table",
+        "uncooked raw shellfish clams seafood"
+      ],
+      "negative_prompts": [
+        "clam chowder soup, steamed clams dish with lemongrass, or grilled oysters with cheese"
+      ],
+      "external_aliases": ["clam", "clams", "oyster", "oysters", "shellfish", "cockle", "mussel", "ngao", "ngheu", "so", "hau", "ngao so"]
+    },
+    {
+      "id": 71,
+      "slug": "thanh_long",
+      "name_vi": "Thanh long",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh ripe pink dragon fruit pitaya halved", "whole dragon fruit"],
+      "openverse_queries": ["fresh dragon fruit pitaya"],
+      "bing_queries": [
+        "fresh ripe bright pink dragon fruit pitaya halved white flesh black seeds isolated white background",
+        "whole and halved fresh dragon fruit on wooden table",
+        "quả thanh long ruột trắng ruột đỏ tươi"
+      ],
+      "clip_prompts": [
+        "a photo of fresh ripe bright pink-red dragon fruit pitaya whole with green scales or halved showing speckled flesh",
+        "raw fresh tropical dragon fruit on table"
+      ],
+      "negative_prompts": [
+        "dragon fruit smoothie bowl, cactus farm outdoors, or juice glass"
+      ],
+      "external_aliases": ["dragon fruit", "dragonfruit", "pitaya", "pitahaya", "thanh long"]
+    },
+    {
+      "id": 72,
+      "slug": "cherry",
+      "name_vi": "Cherry",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh red cherries with stems", "sweet cherries fruit"],
+      "openverse_queries": ["fresh red cherries fruit"],
+      "bing_queries": [
+        "fresh ripe red cherries with stems isolated white background",
+        "fresh red sweet cherries fruit bowl on table",
+        "quả cherry đỏ tươi có cuống"
+      ],
+      "clip_prompts": [
+        "a photo of fresh ripe glossy red cherries with green stems on white background or table",
+        "raw fresh sweet red cherry fruits"
+      ],
+      "negative_prompts": [
+        "cherry blossom flowers on tree, cherry pie cake, or cherry tomato",
+        "cherry jam jar or cocktail drink"
+      ],
+      "external_aliases": ["cherry", "cherries", "red cherry", "sweet cherry", "qua cherry", "anh dao"]
+    },
+    {
+      "id": 73,
+      "slug": "khe",
+      "name_vi": "Khế",
+      "openimages_classes": [],
+      "wikimedia_queries": ["fresh starfruit carambola whole and sliced", "star fruit carambola"],
+      "openverse_queries": ["fresh starfruit carambola"],
+      "bing_queries": [
+        "fresh ripe yellow green starfruit carambola whole and star sliced isolated white background",
+        "fresh carambola star fruit on wooden table",
+        "quả khế tươi nguyên quả và cắt lát ngôi sao"
+      ],
+      "clip_prompts": [
+        "a photo of fresh yellow-green starfruit carambola with five ridges or star-shaped cross section slices",
+        "raw fresh carambola star fruit"
+      ],
+      "negative_prompts": [
+        "starfruit tree outdoors, dried starfruit, or fruit juice glass"
+      ],
+      "external_aliases": ["starfruit", "star fruit", "carambola", "khe", "qua khe"]
+    }
+  ]
+}

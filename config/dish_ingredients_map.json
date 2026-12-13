@@ -1,0 +1,821 @@
+{
+  "version": "1.0.0",
+  "num_dishes": 81,
+  "dishes": {
+    "uc_ga": {
+      "recipe_id": 1,
+      "name_vi": "Ức gà",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức"
+      ]
+    },
+    "thit_bo_xao_hanh_tay": {
+      "recipe_id": 2,
+      "name_vi": "Thịt bò xào hành tây",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Hành tây"
+      ]
+    },
+    "thit_bo_xao_gung": {
+      "recipe_id": 3,
+      "name_vi": "Thịt bò xào gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Gừng"
+      ]
+    },
+    "trung_chien_hanh": {
+      "recipe_id": 4,
+      "name_vi": "Trứng chiên hành",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Trứng",
+        "Hành lá"
+      ]
+    },
+    "ca_hoi_ap_chao": {
+      "recipe_id": 5,
+      "name_vi": "Cá hồi áp chảo",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi",
+        "Chanh"
+      ]
+    },
+    "bo_ham_ca_rot": {
+      "recipe_id": 6,
+      "name_vi": "Bò hầm cà rốt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Cà rốt"
+      ]
+    },
+    "salad_ca_rot_chanh": {
+      "recipe_id": 7,
+      "name_vi": "Salad cà rốt chanh",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Cà rốt",
+        "Chanh"
+      ]
+    },
+    "nuoc_chanh_gung": {
+      "recipe_id": 8,
+      "name_vi": "Nước chanh gừng",
+      "dish_type": "DRINK",
+      "ingredients": [
+        "Chanh",
+        "Gừng"
+      ]
+    },
+    "dau_ran": {
+      "recipe_id": 9,
+      "name_vi": "Đậu rán",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Đậu phụ"
+      ]
+    },
+    "bun_dau_mam_tom": {
+      "recipe_id": 10,
+      "name_vi": "Bún đậu mắm tôm",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Mắm tôm",
+        "Bún tươi"
+      ]
+    },
+    "salad_ga_ca_rot": {
+      "recipe_id": 11,
+      "name_vi": "Salad gà cà rốt",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Cà rốt",
+        "Chanh"
+      ]
+    },
+    "bo_xao_hanh_tay_ca_chua": {
+      "recipe_id": 12,
+      "name_vi": "Bò xào hành tây cà chua",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Hành tây",
+        "Cà chua"
+      ]
+    },
+    "dau_phu_sot_ca_chua": {
+      "recipe_id": 13,
+      "name_vi": "Đậu phụ sốt cà chua",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Cà chua",
+        "Hành lá"
+      ]
+    },
+    "canh_trung_ca_chua": {
+      "recipe_id": 14,
+      "name_vi": "Canh trứng cà chua",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Trứng",
+        "Cà chua",
+        "Hành lá"
+      ]
+    },
+    "ca_hoi_ap_chao_sot_gung": {
+      "recipe_id": 15,
+      "name_vi": "Cá hồi áp chảo sốt gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi",
+        "Gừng"
+      ]
+    },
+    "bun_xao_thit_bo": {
+      "recipe_id": 16,
+      "name_vi": "Bún xào thịt bò",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Bún tươi",
+        "Thịt bò nạc",
+        "Hành tây"
+      ]
+    },
+    "trung_cuon_hanh_la": {
+      "recipe_id": 17,
+      "name_vi": "Trứng cuộn hành lá",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Trứng",
+        "Hành lá"
+      ]
+    },
+    "canh_ca_hoi_gung": {
+      "recipe_id": 18,
+      "name_vi": "Canh cá hồi gừng",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Cá hồi",
+        "Cà chua",
+        "Gừng",
+        "Hành lá"
+      ]
+    },
+    "dau_phu_ham_ca_rot": {
+      "recipe_id": 19,
+      "name_vi": "Đậu phụ hầm cà rốt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Cà rốt"
+      ]
+    },
+    "ga_ap_chao_chanh_gung": {
+      "recipe_id": 20,
+      "name_vi": "Gà áp chảo chanh gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Chanh",
+        "Gừng"
+      ]
+    },
+    "uc_ga_sot_mam_tom_gung": {
+      "recipe_id": 21,
+      "name_vi": "Ức gà sốt mắm tôm gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Mắm tôm",
+        "Gừng"
+      ]
+    },
+    "ca_hoi_kho_to": {
+      "recipe_id": 22,
+      "name_vi": "Cá hồi kho tộ",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi",
+        "Gừng",
+        "Hành lá"
+      ]
+    },
+    "bun_bo_xao_hanh_tay": {
+      "recipe_id": 23,
+      "name_vi": "Bún bò xào hành tây",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Bún tươi",
+        "Thịt bò nạc",
+        "Hành tây"
+      ]
+    },
+    "dau_phu_tam_hanh": {
+      "recipe_id": 24,
+      "name_vi": "Đậu phụ tẩm hành",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Hành lá"
+      ]
+    },
+    "canh_chua_ca_hoi": {
+      "recipe_id": 25,
+      "name_vi": "Canh chua cá hồi",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Cá hồi",
+        "Chanh",
+        "Cà chua",
+        "Cà rốt"
+      ]
+    },
+    "trung_duc_dau_phu": {
+      "recipe_id": 26,
+      "name_vi": "Trứng đúc đậu phụ",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Trứng",
+        "Đậu phụ",
+        "Hành lá"
+      ]
+    },
+    "bo_kho_mam_tom_gung": {
+      "recipe_id": 27,
+      "name_vi": "Bò kho mắm tôm gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Mắm tôm",
+        "Gừng"
+      ]
+    },
+    "salad_hanh_tay_ca_chua": {
+      "recipe_id": 28,
+      "name_vi": "Salad hành tây cà chua",
+      "dish_type": "APPETIZER",
+      "ingredients": [
+        "Hành tây",
+        "Cà chua",
+        "Chanh"
+      ]
+    },
+    "ga_rang_gung": {
+      "recipe_id": 29,
+      "name_vi": "Gà rang gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Gừng"
+      ]
+    },
+    "bun_dau_mam_tom_day_du": {
+      "recipe_id": 30,
+      "name_vi": "Bún đậu mắm tôm đầy đủ",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Bún tươi",
+        "Đậu phụ",
+        "Mắm tôm",
+        "Chanh"
+      ]
+    },
+    "uc_ga_kho_sa_ot": {
+      "recipe_id": 31,
+      "name_vi": "Ức gà kho sả ớt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "ca_hoi_sot_tieu_den": {
+      "recipe_id": 32,
+      "name_vi": "Cá hồi sốt tiêu đen",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi"
+      ]
+    },
+    "bun_bo_cham_mam_tom": {
+      "recipe_id": 33,
+      "name_vi": "Bún bò chấm mắm tôm",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Bún tươi",
+        "Thịt bò nạc",
+        "Mắm tôm",
+        "Chanh"
+      ]
+    },
+    "canh_bo_ham_sa_gung": {
+      "recipe_id": 34,
+      "name_vi": "Canh bò hầm sả gừng",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Sả tươi",
+        "Gừng"
+      ]
+    },
+    "dau_phu_xao_sa_ot": {
+      "recipe_id": 35,
+      "name_vi": "Đậu phụ xào sả ớt",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "trung_chien_sa_ot": {
+      "recipe_id": 36,
+      "name_vi": "Trứng chiên sả ớt",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Trứng",
+        "Sả tươi",
+        "Hành lá"
+      ]
+    },
+    "salad_ca_hoi_tai_chanh": {
+      "recipe_id": 37,
+      "name_vi": "Salad cá hồi tái chanh",
+      "dish_type": "APPETIZER",
+      "ingredients": [
+        "Cá hồi",
+        "Chanh",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "ga_ham_ca_rot_tieu": {
+      "recipe_id": 38,
+      "name_vi": "Gà hầm cà rốt tiêu",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Thịt gà ức",
+        "Cà rốt"
+      ]
+    },
+    "bun_tron_mam_hanh": {
+      "recipe_id": 39,
+      "name_vi": "Bún trộn mắm hành",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Bún tươi",
+        "Hành lá"
+      ]
+    },
+    "bo_xao_sa_ot": {
+      "recipe_id": 40,
+      "name_vi": "Bò xào sả ớt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "bun_ca_hoi_sa_ot": {
+      "recipe_id": 41,
+      "name_vi": "Bún cá hồi sả ớt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi",
+        "Bún tươi",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "trung_hap_dau_phu_ca_chua": {
+      "recipe_id": 42,
+      "name_vi": "Trứng hấp đậu phụ cà chua",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Trứng",
+        "Đậu phụ",
+        "Cà chua"
+      ]
+    },
+    "bo_xao_ngu_vi": {
+      "recipe_id": 43,
+      "name_vi": "Bò xào ngũ vị",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Gừng",
+        "Sả tươi"
+      ]
+    },
+    "nom_ca_rot_mam_tom": {
+      "recipe_id": 44,
+      "name_vi": "Nộm cà rốt mắm tôm",
+      "dish_type": "APPETIZER",
+      "ingredients": [
+        "Cà rốt",
+        "Mắm tôm",
+        "Chanh"
+      ]
+    },
+    "canh_ga_ca_chua": {
+      "recipe_id": 45,
+      "name_vi": "Canh gà cà chua",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Thịt gà ức",
+        "Cà chua",
+        "Hành lá"
+      ]
+    },
+    "bun_tron_ca_hoi_healthy": {
+      "recipe_id": 46,
+      "name_vi": "Bún trộn cá hồi healthy",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá hồi",
+        "Bún tươi",
+        "Chanh"
+      ]
+    },
+    "dau_phu_sot_mam_tom_sa": {
+      "recipe_id": 47,
+      "name_vi": "Đậu phụ sốt mắm tôm sả",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Đậu phụ",
+        "Mắm tôm",
+        "Sả tươi",
+        "Ớt"
+      ]
+    },
+    "bo_sot_tieu_ca_rot": {
+      "recipe_id": 48,
+      "name_vi": "Bò sốt tiêu cà rốt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt bò nạc",
+        "Cà rốt"
+      ]
+    },
+    "trung_xao_tong_hop": {
+      "recipe_id": 49,
+      "name_vi": "Trứng xào tổng hợp",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Trứng",
+        "Cà chua",
+        "Hành tây"
+      ]
+    },
+    "nuoc_thanh_loc_chanh_sa_gung": {
+      "recipe_id": 50,
+      "name_vi": "Nước thanh lọc chanh sả gừng",
+      "dish_type": "DRINK",
+      "ingredients": [
+        "Chanh",
+        "Sả tươi",
+        "Gừng"
+      ]
+    },
+    "ca_kho_gung": {
+      "recipe_id": 51,
+      "name_vi": "Cá kho gừng",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Gừng",
+        "Cá"
+      ]
+    },
+    "pho_bo_tai_chin_thanh_ngot": {
+      "recipe_id": 52,
+      "name_vi": "Phở bò tái chín thanh ngọt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Phở tươi",
+        "Thịt bò nạc",
+        "Hành tây",
+        "Gừng",
+        "Hành lá",
+        "Ngò rí"
+      ]
+    },
+    "suon_non_ram_man_ngot": {
+      "recipe_id": 53,
+      "name_vi": "Sườn non ram mặn ngọt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Sườn non heo",
+        "Tỏi",
+        "Hành tím"
+      ]
+    },
+    "thit_kho_tau_trung_cut": {
+      "recipe_id": 54,
+      "name_vi": "Thịt kho tàu trứng cút",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt heo ba chỉ",
+        "Trứng cút",
+        "Hành tím"
+      ]
+    },
+    "ca_loc_kho_tieu_toi_ot": {
+      "recipe_id": 55,
+      "name_vi": "Cá lóc kho tiêu tỏi ớt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá lóc",
+        "Hành tím",
+        "Ớt",
+        "Hành lá"
+      ]
+    },
+    "tom_su_rim_man_ngot": {
+      "recipe_id": 56,
+      "name_vi": "Tôm sú rim mặn ngọt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Tôm sú",
+        "Tỏi",
+        "Hành lá"
+      ]
+    },
+    "ga_xao_nam_huong_cai_ngot": {
+      "recipe_id": 57,
+      "name_vi": "Gà xào nấm hương cải ngọt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Nấm hương",
+        "Rau cải ngọt",
+        "Tỏi"
+      ]
+    },
+    "muc_xao_can_tay_ca_rot": {
+      "recipe_id": 58,
+      "name_vi": "Mực xào cần tây cà rốt",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Mực",
+        "Cần tây",
+        "Cà rốt",
+        "Hành tây",
+        "Tỏi"
+      ]
+    },
+    "mien_xao_tom_muc_hai_san": {
+      "recipe_id": 59,
+      "name_vi": "Miến xào tôm mực hải sản",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Miến dong",
+        "Tôm",
+        "Mực",
+        "Cải thảo",
+        "Cà rốt"
+      ]
+    },
+    "com_chien_trung_cha_lua_dau_co_ve": {
+      "recipe_id": 60,
+      "name_vi": "Cơm chiên trứng chả lụa đậu cô ve",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Gạo tẻ",
+        "Trứng gà",
+        "Chả lụa",
+        "Đậu cô ve",
+        "Cà rốt"
+      ]
+    },
+    "thit_vien_sot_ca_chua_nam_rom": {
+      "recipe_id": 61,
+      "name_vi": "Thịt viên sốt cà chua nấm rơm",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt heo xay",
+        "Cà chua",
+        "Nấm rơm",
+        "Hành tím",
+        "Hành lá"
+      ]
+    },
+    "uc_ga_nuong_mat_ong_chanh_sa": {
+      "recipe_id": 62,
+      "name_vi": "Ức gà nướng mật ong chanh sả",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Thịt gà ức",
+        "Sả tươi",
+        "Chanh",
+        "Tỏi"
+      ]
+    },
+    "ca_basa_ap_chao_sot_nghe_thi_la": {
+      "recipe_id": 63,
+      "name_vi": "Cá basa áp chảo sốt nghệ thì là",
+      "dish_type": "MAIN_DISH",
+      "ingredients": [
+        "Cá basa",
+        "Nghệ tươi",
+        "Thì là",
+        "Hành lá"
+      ]
+    },
+    "canh_chua_ngheu_ca_chua_thom_ngot": {
+      "recipe_id": 64,
+      "name_vi": "Canh chua nghêu cà chua thơm ngọt",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Nghêu",
+        "Cà chua",
+        "Dứa",
+        "Hành lá",
+        "Gừng"
+      ]
+    },
+    "canh_rau_ngot_thit_heo_bam": {
+      "recipe_id": 65,
+      "name_vi": "Canh rau ngót thịt heo băm",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Rau ngót",
+        "Thịt heo xay",
+        "Hành tím"
+      ]
+    },
+    "canh_bau_nau_tom_tuoi": {
+      "recipe_id": 66,
+      "name_vi": "Canh bầu nấu tôm tươi",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Bầu",
+        "Tôm",
+        "Hành lá",
+        "Hành tím"
+      ]
+    },
+    "canh_bi_do_dau_phong_thit_bam": {
+      "recipe_id": 67,
+      "name_vi": "Canh bí đỏ đậu phộng thịt băm",
+      "dish_type": "SOUP",
+      "ingredients": [
+        "Bí ngô",
+        "Lạc",
+        "Thịt heo xay",
+        "Hành lá"
+      ]
+    },
+    "rau_muong_xao_toi_gion_xanh": {
+      "recipe_id": 68,
+      "name_vi": "Rau muống xào tỏi giòn xanh",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Rau muống",
+        "Tỏi"
+      ]
+    },
+    "cai_thia_xao_nam_dong_co_dau_hao": {
+      "recipe_id": 69,
+      "name_vi": "Cải thìa xào nấm đông cô dầu hào",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Cải thìa",
+        "Nấm hương",
+        "Tỏi"
+      ]
+    },
+    "dau_hu_non_hap_trung_thit_bam": {
+      "recipe_id": 70,
+      "name_vi": "Đậu hũ non hấp trứng thịt băm",
+      "dish_type": "SIDE_DISH",
+      "ingredients": [
+        "Đậu hũ non",
+        "Trứng gà",
+        "Thịt heo xay",
+        "Hành lá"
+      ]
+    },
+    "goi_xoai_xanh_tom_kho_gion_ngot": {
+      "recipe_id": 71,
+      "name_vi": "Gỏi xoài xanh tôm khô giòn ngọt",
+      "dish_type": "APPETIZER",
+      "ingredients": [
+        "Xoài",
+        "Tôm",
+        "Lạc",
+        "Ớt"
+      ]
+    },
+    "salad_uc_ga_bo_dau_giam_healthy": {
+      "recipe_id": 72,
+      "name_vi": "Salad ức gà bơ dầu giấm healthy",
+      "dish_type": "APPETIZER",
+      "ingredients": [
+        "Thịt gà ức",
+        "Bơ",
+        "Xà lách",
+        "Cà chua"
+      ]
+    },
+    "tra_chanh_sa_mat_ong_giai_nhiet": {
+      "recipe_id": 73,
+      "name_vi": "Trà chanh sả mật ong giải nhiệt",
+      "dish_type": "DRINK",
+      "ingredients": [
+        "Trà xanh",
+        "Sả tươi",
+        "Chanh"
+      ]
+    },
+    "sua_chua_trai_cay_hat_chia": {
+      "recipe_id": 74,
+      "name_vi": "Sữa chua trái cây hạt chia",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Sữa chua",
+        "Dâu tây",
+        "Chuối",
+        "Hạt chia"
+      ]
+    },
+    "banh_chuoi_yen_mach_ap_chao": {
+      "recipe_id": 75,
+      "name_vi": "Bánh chuối yến mạch áp chảo",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Chuối",
+        "Yến mạch",
+        "Trứng gà"
+      ]
+    },
+    "che_dau_xanh_hat_sen_thanh_mat": {
+      "recipe_id": 76,
+      "name_vi": "Chè đậu xanh hạt sen thanh mát",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Đậu xanh",
+        "Hạt sen",
+        "Nước cốt dừa"
+      ]
+    },
+    "che_ngo_nuoc_cot_dua_deo_thom": {
+      "recipe_id": 77,
+      "name_vi": "Chè ngô nước cốt dừa dẻo thơm",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Ngô",
+        "Nước cốt dừa"
+      ]
+    },
+    "sinh_to_bo_xoai_sua_chua": {
+      "recipe_id": 78,
+      "name_vi": "Sinh tố bơ xoài sữa chua",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Bơ",
+        "Xoài",
+        "Sữa chua",
+        "Sữa đặc"
+      ]
+    },
+    "tao_ap_chao_mat_ong_bot_que": {
+      "recipe_id": 79,
+      "name_vi": "Táo áp chảo mật ong bột quế",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Táo",
+        "Chanh"
+      ]
+    },
+    "thanh_long_sua_chua_hat_dieu_gion": {
+      "recipe_id": 80,
+      "name_vi": "Thanh long sữa chua hạt điều giòn",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Thanh long",
+        "Sữa chua",
+        "Hạt điều"
+      ]
+    },
+    "che_dau_do_nuoc_cot_dua": {
+      "recipe_id": 81,
+      "name_vi": "Chè đậu đỏ nước cốt dừa",
+      "dish_type": "DESSERT",
+      "ingredients": [
+        "Đậu đỏ",
+        "Nước cốt dừa"
+      ]
+    }
+  }
+}

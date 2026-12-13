@@ -1,0 +1,32 @@
+# Python dependencies
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Dataset & training runs (heavy files)
+dataset/raw/*
+dataset/processed/*
+dataset/cls/
+dataset/_cache_openimages/
+dataset/_rejected/
+dataset/_rejected_semantic/
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+runs/
+*.onnx
+*.engine
+
+# Runtime temp & debug outputs
+python-ai/temp_uploads/
+python-ai/outputs/
+backend-express/uploads/
+backend-express/outputs/
+backend-express/node_modules/
+backend-express/.env
+
+# Archives & docs
+*.zip
+*.docx

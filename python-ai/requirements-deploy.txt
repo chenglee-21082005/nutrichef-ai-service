@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+Flask>=3.0.0
+flask-cors>=5.0.0
+torch>=2.3.0
+torchvision>=0.18.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0
+pillow>=10.4.0
+numpy>=1.26.0
+scipy>=1.13.0
+PyYAML>=6.0.1
+requests>=2.32.0
+SpeechRecognition>=3.10.0
+pydub>=0.25.1

@@ -1,0 +1,85 @@
+# Cấu hình dataset YOLOv8/YOLO11 cho module Nhận diện Nguyên liệu Tiếng Việt (74 lớp)
+# Đường dẫn tương đối tới thư mục dataset (sau khi chạy prepare_dataset.py)
+path: ../dataset/processed
+train: images/train
+val: images/val
+test: images/test
+
+nc: 74
+
+# Nhãn tiếng Việt mở rộng từ bảng ingredient (DB.sql & Data.sql) + nguyên liệu bếp Việt phổ biến
+names:
+  0: Thịt gà ức
+  1: Thịt bò nạc
+  2: Thịt heo ba chỉ
+  3: Cá hồi
+  4: Cá thu
+  5: Tôm sú
+  6: Mực
+  7: Trứng
+  8: Đậu phụ
+  9: Bánh mì
+  10: Bún tươi
+  11: Ngô
+  12: Khoai tây
+  13: Khoai lang
+  14: Cà rốt
+  15: Cà chua
+  16: Rau muống
+  17: Súp lơ
+  18: Cải thìa
+  19: Bắp cải
+  20: Xà lách
+  21: Hành tây
+  22: Hành lá
+  23: Dưa chuột
+  24: Cà tím
+  25: Bí ngô
+  26: Mướp đắng
+  27: Giá đỗ
+  28: Nấm kim châm
+  29: Tỏi
+  30: Ớt
+  31: Gừng
+  32: Sả tươi
+  33: Chanh
+  34: Táo
+  35: Chuối
+  36: Cam
+  37: Dứa
+  38: Dưa hấu
+  39: Ớt chuông
+  40: Bơ
+  41: Xoài
+  42: Nho
+  43: Dâu tây
+  44: Kiwi
+  45: Lê
+  46: Đào
+  47: Bưởi
+  48: Đu đủ
+  49: Dừa
+  50: Măng tây
+  51: Cần tây
+  52: Đậu bắp
+  53: Củ cải
+  54: Su hào
+  55: Bí xanh
+  56: Rau chân vịt
+  57: Rau dền
+  58: Rau mồng tơi
+  59: Xúc xích
+  60: Phô mai
+  61: Súp lơ trắng
+  62: Cải thảo
+  63: Đậu cô ve
+  64: Mướp hương
+  65: Hành tím
+  66: Nghệ
+  67: Nấm hương
+  68: Rau mùi
+  69: Cua ghẹ
+  70: Ngao sò
+  71: Thanh long
+  72: Cherry
+  73: Khế

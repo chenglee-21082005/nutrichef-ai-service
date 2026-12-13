@@ -1,0 +1,1 @@
+"""Package huấn luyện và đánh giá mô hình YOLOv8 xuất file .pt cuối."""

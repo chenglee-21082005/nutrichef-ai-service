@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.git/
+dataset/
+notebooks/
+backend-express/
+tests/
+scripts/
+sql/
+*.zip
+*.docx
+python-ai/temp_uploads/*
+python-ai/outputs/*

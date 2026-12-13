@@ -1,0 +1,2193 @@
+{
+  "version": "1.0.0",
+  "description": "Cấu hình nguồn ảnh và prompt CLIP cho 81 món ăn tiếng Việt",
+  "sources": [
+    {
+      "id": 0,
+      "recipe_id": 1,
+      "slug": "uc_ga",
+      "name_vi": "Ức gà",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "openverse_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "bing_queries": [
+        "món Ức gà cách làm",
+        "Ức gà ngon",
+        "boiled or cooked chicken breast dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically boiled or cooked chicken breast dish",
+        "a plated serving or bowl of boiled or cooked chicken breast dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 1,
+      "recipe_id": 2,
+      "slug": "thit_bo_xao_hanh_tay",
+      "name_vi": "Thịt bò xào hành tây",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese stir-fried beef"
+      ],
+      "openverse_queries": [
+        "Vietnamese stir-fried beef"
+      ],
+      "bing_queries": [
+        "món Thịt bò xào hành tây cách làm",
+        "Thịt bò xào hành tây ngon",
+        "Vietnamese stir-fried beef plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese stir-fried beef",
+        "a plated serving or bowl of Vietnamese stir-fried beef ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 2,
+      "recipe_id": 3,
+      "slug": "thit_bo_xao_gung",
+      "name_vi": "Thịt bò xào gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese stir-fried beef"
+      ],
+      "openverse_queries": [
+        "Vietnamese stir-fried beef"
+      ],
+      "bing_queries": [
+        "món Thịt bò xào gừng cách làm",
+        "Thịt bò xào gừng ngon",
+        "Vietnamese stir-fried beef plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese stir-fried beef",
+        "a plated serving or bowl of Vietnamese stir-fried beef ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 3,
+      "recipe_id": 4,
+      "slug": "trung_chien_hanh",
+      "name_vi": "Trứng chiên hành",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese omelette fried eggs"
+      ],
+      "openverse_queries": [
+        "Vietnamese omelette fried eggs"
+      ],
+      "bing_queries": [
+        "món Trứng chiên hành cách làm",
+        "Trứng chiên hành ngon",
+        "Vietnamese omelette fried eggs plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese omelette fried eggs",
+        "a plated serving or bowl of Vietnamese omelette fried eggs ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 4,
+      "recipe_id": 5,
+      "slug": "ca_hoi_ap_chao",
+      "name_vi": "Cá hồi áp chảo",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "pan-seared salmon fillet"
+      ],
+      "openverse_queries": [
+        "pan-seared salmon fillet"
+      ],
+      "bing_queries": [
+        "món Cá hồi áp chảo cách làm",
+        "Cá hồi áp chảo ngon",
+        "pan-seared salmon fillet plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically pan-seared salmon fillet",
+        "a plated serving or bowl of pan-seared salmon fillet ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 5,
+      "recipe_id": 6,
+      "slug": "bo_ham_ca_rot",
+      "name_vi": "Bò hầm cà rốt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese beef stew with carrots"
+      ],
+      "openverse_queries": [
+        "Vietnamese beef stew with carrots"
+      ],
+      "bing_queries": [
+        "món Bò hầm cà rốt cách làm",
+        "Bò hầm cà rốt ngon",
+        "Vietnamese beef stew with carrots plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese beef stew with carrots",
+        "a plated serving or bowl of Vietnamese beef stew with carrots ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 6,
+      "recipe_id": 7,
+      "slug": "salad_ca_rot_chanh",
+      "name_vi": "Salad cà rốt chanh",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fresh vegetable salad"
+      ],
+      "openverse_queries": [
+        "fresh vegetable salad"
+      ],
+      "bing_queries": [
+        "món Salad cà rốt chanh cách làm",
+        "Salad cà rốt chanh ngon",
+        "fresh vegetable salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically fresh vegetable salad",
+        "a plated serving or bowl of fresh vegetable salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 7,
+      "recipe_id": 8,
+      "slug": "nuoc_chanh_gung",
+      "name_vi": "Nước chanh gừng",
+      "dish_type": "DRINK",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "ginger lemon drink"
+      ],
+      "openverse_queries": [
+        "ginger lemon drink"
+      ],
+      "bing_queries": [
+        "món Nước chanh gừng cách làm",
+        "Nước chanh gừng ngon",
+        "ginger lemon drink plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese beverage drink glass, specifically ginger lemon drink",
+        "a plated serving or bowl of ginger lemon drink ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 8,
+      "recipe_id": 9,
+      "slug": "dau_ran",
+      "name_vi": "Đậu rán",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese crispy fried tofu"
+      ],
+      "openverse_queries": [
+        "Vietnamese crispy fried tofu"
+      ],
+      "bing_queries": [
+        "món Đậu rán cách làm",
+        "Đậu rán ngon",
+        "Vietnamese crispy fried tofu plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese crispy fried tofu",
+        "a plated serving or bowl of Vietnamese crispy fried tofu ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 9,
+      "recipe_id": 10,
+      "slug": "bun_dau_mam_tom",
+      "name_vi": "Bún đậu mắm tôm",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste"
+      ],
+      "openverse_queries": [
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste"
+      ],
+      "bing_queries": [
+        "món Bún đậu mắm tôm cách làm",
+        "Bún đậu mắm tôm ngon",
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste",
+        "a plated serving or bowl of bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 10,
+      "recipe_id": 11,
+      "slug": "salad_ga_ca_rot",
+      "name_vi": "Salad gà cà rốt",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fresh vegetable salad"
+      ],
+      "openverse_queries": [
+        "fresh vegetable salad"
+      ],
+      "bing_queries": [
+        "món Salad gà cà rốt cách làm",
+        "Salad gà cà rốt ngon",
+        "fresh vegetable salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically fresh vegetable salad",
+        "a plated serving or bowl of fresh vegetable salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 11,
+      "recipe_id": 12,
+      "slug": "bo_xao_hanh_tay_ca_chua",
+      "name_vi": "Bò xào hành tây cà chua",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bò xào hành tây cà chua cách làm",
+        "Bò xào hành tây cà chua ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 12,
+      "recipe_id": 13,
+      "slug": "dau_phu_sot_ca_chua",
+      "name_vi": "Đậu phụ sốt cà chua",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "tofu in tomato sauce Vietnamese dish"
+      ],
+      "openverse_queries": [
+        "tofu in tomato sauce Vietnamese dish"
+      ],
+      "bing_queries": [
+        "món Đậu phụ sốt cà chua cách làm",
+        "Đậu phụ sốt cà chua ngon",
+        "tofu in tomato sauce Vietnamese dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically tofu in tomato sauce Vietnamese dish",
+        "a plated serving or bowl of tofu in tomato sauce Vietnamese dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 13,
+      "recipe_id": 14,
+      "slug": "canh_trung_ca_chua",
+      "name_vi": "Canh trứng cà chua",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese egg drop tomato soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese egg drop tomato soup"
+      ],
+      "bing_queries": [
+        "món Canh trứng cà chua cách làm",
+        "Canh trứng cà chua ngon",
+        "Vietnamese egg drop tomato soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese egg drop tomato soup",
+        "a plated serving or bowl of Vietnamese egg drop tomato soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 14,
+      "recipe_id": 15,
+      "slug": "ca_hoi_ap_chao_sot_gung",
+      "name_vi": "Cá hồi áp chảo sốt gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "pan-seared salmon fillet"
+      ],
+      "openverse_queries": [
+        "pan-seared salmon fillet"
+      ],
+      "bing_queries": [
+        "món Cá hồi áp chảo sốt gừng cách làm",
+        "Cá hồi áp chảo sốt gừng ngon",
+        "pan-seared salmon fillet plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically pan-seared salmon fillet",
+        "a plated serving or bowl of pan-seared salmon fillet ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 15,
+      "recipe_id": 16,
+      "slug": "bun_xao_thit_bo",
+      "name_vi": "Bún xào thịt bò",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese stir-fried rice vermicelli"
+      ],
+      "openverse_queries": [
+        "Vietnamese stir-fried rice vermicelli"
+      ],
+      "bing_queries": [
+        "món Bún xào thịt bò cách làm",
+        "Bún xào thịt bò ngon",
+        "Vietnamese stir-fried rice vermicelli plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese stir-fried rice vermicelli",
+        "a plated serving or bowl of Vietnamese stir-fried rice vermicelli ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 16,
+      "recipe_id": 17,
+      "slug": "trung_cuon_hanh_la",
+      "name_vi": "Trứng cuộn hành lá",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "rolled egg omelette with scallions"
+      ],
+      "openverse_queries": [
+        "rolled egg omelette with scallions"
+      ],
+      "bing_queries": [
+        "món Trứng cuộn hành lá cách làm",
+        "Trứng cuộn hành lá ngon",
+        "rolled egg omelette with scallions plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically rolled egg omelette with scallions",
+        "a plated serving or bowl of rolled egg omelette with scallions ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 17,
+      "recipe_id": 18,
+      "slug": "canh_ca_hoi_gung",
+      "name_vi": "Canh cá hồi gừng",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese salmon ginger soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese salmon ginger soup"
+      ],
+      "bing_queries": [
+        "món Canh cá hồi gừng cách làm",
+        "Canh cá hồi gừng ngon",
+        "Vietnamese salmon ginger soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese salmon ginger soup",
+        "a plated serving or bowl of Vietnamese salmon ginger soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 18,
+      "recipe_id": 19,
+      "slug": "dau_phu_ham_ca_rot",
+      "name_vi": "Đậu phụ hầm cà rốt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Đậu phụ hầm cà rốt cách làm",
+        "Đậu phụ hầm cà rốt ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 19,
+      "recipe_id": 20,
+      "slug": "ga_ap_chao_chanh_gung",
+      "name_vi": "Gà áp chảo chanh gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Gà áp chảo chanh gừng cách làm",
+        "Gà áp chảo chanh gừng ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 20,
+      "recipe_id": 21,
+      "slug": "uc_ga_sot_mam_tom_gung",
+      "name_vi": "Ức gà sốt mắm tôm gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "openverse_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "bing_queries": [
+        "món Ức gà sốt mắm tôm gừng cách làm",
+        "Ức gà sốt mắm tôm gừng ngon",
+        "boiled or cooked chicken breast dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically boiled or cooked chicken breast dish",
+        "a plated serving or bowl of boiled or cooked chicken breast dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 21,
+      "recipe_id": 22,
+      "slug": "ca_hoi_kho_to",
+      "name_vi": "Cá hồi kho tộ",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese braised salmon in claypot"
+      ],
+      "openverse_queries": [
+        "Vietnamese braised salmon in claypot"
+      ],
+      "bing_queries": [
+        "món Cá hồi kho tộ cách làm",
+        "Cá hồi kho tộ ngon",
+        "Vietnamese braised salmon in claypot plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese braised salmon in claypot",
+        "a plated serving or bowl of Vietnamese braised salmon in claypot ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 22,
+      "recipe_id": 23,
+      "slug": "bun_bo_xao_hanh_tay",
+      "name_vi": "Bún bò xào hành tây",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese beef vermicelli noodle bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese beef vermicelli noodle bowl"
+      ],
+      "bing_queries": [
+        "món Bún bò xào hành tây cách làm",
+        "Bún bò xào hành tây ngon",
+        "Vietnamese beef vermicelli noodle bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese beef vermicelli noodle bowl",
+        "a plated serving or bowl of Vietnamese beef vermicelli noodle bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 23,
+      "recipe_id": 24,
+      "slug": "dau_phu_tam_hanh",
+      "name_vi": "Đậu phụ tẩm hành",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese fried tofu with scallion oil"
+      ],
+      "openverse_queries": [
+        "Vietnamese fried tofu with scallion oil"
+      ],
+      "bing_queries": [
+        "món Đậu phụ tẩm hành cách làm",
+        "Đậu phụ tẩm hành ngon",
+        "Vietnamese fried tofu with scallion oil plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese fried tofu with scallion oil",
+        "a plated serving or bowl of Vietnamese fried tofu with scallion oil ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 24,
+      "recipe_id": 25,
+      "slug": "canh_chua_ca_hoi",
+      "name_vi": "Canh chua cá hồi",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese sour salmon soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese sour salmon soup"
+      ],
+      "bing_queries": [
+        "món Canh chua cá hồi cách làm",
+        "Canh chua cá hồi ngon",
+        "Vietnamese sour salmon soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese sour salmon soup",
+        "a plated serving or bowl of Vietnamese sour salmon soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 25,
+      "recipe_id": 26,
+      "slug": "trung_duc_dau_phu",
+      "name_vi": "Trứng đúc đậu phụ",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fried egg tofu patty"
+      ],
+      "openverse_queries": [
+        "fried egg tofu patty"
+      ],
+      "bing_queries": [
+        "món Trứng đúc đậu phụ cách làm",
+        "Trứng đúc đậu phụ ngon",
+        "fried egg tofu patty plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically fried egg tofu patty",
+        "a plated serving or bowl of fried egg tofu patty ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 26,
+      "recipe_id": 27,
+      "slug": "bo_kho_mam_tom_gung",
+      "name_vi": "Bò kho mắm tôm gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese braised beef"
+      ],
+      "openverse_queries": [
+        "Vietnamese braised beef"
+      ],
+      "bing_queries": [
+        "món Bò kho mắm tôm gừng cách làm",
+        "Bò kho mắm tôm gừng ngon",
+        "Vietnamese braised beef plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese braised beef",
+        "a plated serving or bowl of Vietnamese braised beef ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 27,
+      "recipe_id": 28,
+      "slug": "salad_hanh_tay_ca_chua",
+      "name_vi": "Salad hành tây cà chua",
+      "dish_type": "APPETIZER",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fresh vegetable salad"
+      ],
+      "openverse_queries": [
+        "fresh vegetable salad"
+      ],
+      "bing_queries": [
+        "món Salad hành tây cà chua cách làm",
+        "Salad hành tây cà chua ngon",
+        "fresh vegetable salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese salad appetizer, specifically fresh vegetable salad",
+        "a plated serving or bowl of fresh vegetable salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 28,
+      "recipe_id": 29,
+      "slug": "ga_rang_gung",
+      "name_vi": "Gà rang gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese ginger braised chicken"
+      ],
+      "openverse_queries": [
+        "Vietnamese ginger braised chicken"
+      ],
+      "bing_queries": [
+        "món Gà rang gừng cách làm",
+        "Gà rang gừng ngon",
+        "Vietnamese ginger braised chicken plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese ginger braised chicken",
+        "a plated serving or bowl of Vietnamese ginger braised chicken ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 29,
+      "recipe_id": 30,
+      "slug": "bun_dau_mam_tom_day_du",
+      "name_vi": "Bún đậu mắm tôm đầy đủ",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste"
+      ],
+      "openverse_queries": [
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste"
+      ],
+      "bing_queries": [
+        "món Bún đậu mắm tôm đầy đủ cách làm",
+        "Bún đậu mắm tôm đầy đủ ngon",
+        "bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste",
+        "a plated serving or bowl of bun dau mam tom Vietnamese fried tofu vermicelli shrimp paste ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 30,
+      "recipe_id": 31,
+      "slug": "uc_ga_kho_sa_ot",
+      "name_vi": "Ức gà kho sả ớt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "openverse_queries": [
+        "boiled or cooked chicken breast dish"
+      ],
+      "bing_queries": [
+        "món Ức gà kho sả ớt cách làm",
+        "Ức gà kho sả ớt ngon",
+        "boiled or cooked chicken breast dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically boiled or cooked chicken breast dish",
+        "a plated serving or bowl of boiled or cooked chicken breast dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 31,
+      "recipe_id": 32,
+      "slug": "ca_hoi_sot_tieu_den",
+      "name_vi": "Cá hồi sốt tiêu đen",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Cá hồi sốt tiêu đen cách làm",
+        "Cá hồi sốt tiêu đen ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 32,
+      "recipe_id": 33,
+      "slug": "bun_bo_cham_mam_tom",
+      "name_vi": "Bún bò chấm mắm tôm",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bún bò chấm mắm tôm cách làm",
+        "Bún bò chấm mắm tôm ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 33,
+      "recipe_id": 34,
+      "slug": "canh_bo_ham_sa_gung",
+      "name_vi": "Canh bò hầm sả gừng",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "bing_queries": [
+        "món Canh bò hầm sả gừng cách làm",
+        "Canh bò hầm sả gừng ngon",
+        "Vietnamese soup bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese soup bowl",
+        "a plated serving or bowl of Vietnamese soup bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 34,
+      "recipe_id": 35,
+      "slug": "dau_phu_xao_sa_ot",
+      "name_vi": "Đậu phụ xào sả ớt",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese side dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese side dish"
+      ],
+      "bing_queries": [
+        "món Đậu phụ xào sả ớt cách làm",
+        "Đậu phụ xào sả ớt ngon",
+        "Vietnamese side dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese side dish",
+        "a plated serving or bowl of Vietnamese side dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 35,
+      "recipe_id": 36,
+      "slug": "trung_chien_sa_ot",
+      "name_vi": "Trứng chiên sả ớt",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese omelette fried eggs"
+      ],
+      "openverse_queries": [
+        "Vietnamese omelette fried eggs"
+      ],
+      "bing_queries": [
+        "món Trứng chiên sả ớt cách làm",
+        "Trứng chiên sả ớt ngon",
+        "Vietnamese omelette fried eggs plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese omelette fried eggs",
+        "a plated serving or bowl of Vietnamese omelette fried eggs ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 36,
+      "recipe_id": 37,
+      "slug": "salad_ca_hoi_tai_chanh",
+      "name_vi": "Salad cá hồi tái chanh",
+      "dish_type": "APPETIZER",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fresh vegetable salad"
+      ],
+      "openverse_queries": [
+        "fresh vegetable salad"
+      ],
+      "bing_queries": [
+        "món Salad cá hồi tái chanh cách làm",
+        "Salad cá hồi tái chanh ngon",
+        "fresh vegetable salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese salad appetizer, specifically fresh vegetable salad",
+        "a plated serving or bowl of fresh vegetable salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 37,
+      "recipe_id": 38,
+      "slug": "ga_ham_ca_rot_tieu",
+      "name_vi": "Gà hầm cà rốt tiêu",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "bing_queries": [
+        "món Gà hầm cà rốt tiêu cách làm",
+        "Gà hầm cà rốt tiêu ngon",
+        "Vietnamese soup bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese soup bowl",
+        "a plated serving or bowl of Vietnamese soup bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 38,
+      "recipe_id": 39,
+      "slug": "bun_tron_mam_hanh",
+      "name_vi": "Bún trộn mắm hành",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese mixed rice vermicelli bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese mixed rice vermicelli bowl"
+      ],
+      "bing_queries": [
+        "món Bún trộn mắm hành cách làm",
+        "Bún trộn mắm hành ngon",
+        "Vietnamese mixed rice vermicelli bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese mixed rice vermicelli bowl",
+        "a plated serving or bowl of Vietnamese mixed rice vermicelli bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 39,
+      "recipe_id": 40,
+      "slug": "bo_xao_sa_ot",
+      "name_vi": "Bò xào sả ớt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bò xào sả ớt cách làm",
+        "Bò xào sả ớt ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 40,
+      "recipe_id": 41,
+      "slug": "bun_ca_hoi_sa_ot",
+      "name_vi": "Bún cá hồi sả ớt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bún cá hồi sả ớt cách làm",
+        "Bún cá hồi sả ớt ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 41,
+      "recipe_id": 42,
+      "slug": "trung_hap_dau_phu_ca_chua",
+      "name_vi": "Trứng hấp đậu phụ cà chua",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "steamed egg with tofu and tomato"
+      ],
+      "openverse_queries": [
+        "steamed egg with tofu and tomato"
+      ],
+      "bing_queries": [
+        "món Trứng hấp đậu phụ cà chua cách làm",
+        "Trứng hấp đậu phụ cà chua ngon",
+        "steamed egg with tofu and tomato plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically steamed egg with tofu and tomato",
+        "a plated serving or bowl of steamed egg with tofu and tomato ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 42,
+      "recipe_id": 43,
+      "slug": "bo_xao_ngu_vi",
+      "name_vi": "Bò xào ngũ vị",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bò xào ngũ vị cách làm",
+        "Bò xào ngũ vị ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 43,
+      "recipe_id": 44,
+      "slug": "nom_ca_rot_mam_tom",
+      "name_vi": "Nộm cà rốt mắm tôm",
+      "dish_type": "APPETIZER",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese shredded salad"
+      ],
+      "openverse_queries": [
+        "Vietnamese shredded salad"
+      ],
+      "bing_queries": [
+        "món Nộm cà rốt mắm tôm cách làm",
+        "Nộm cà rốt mắm tôm ngon",
+        "Vietnamese shredded salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese salad appetizer, specifically Vietnamese shredded salad",
+        "a plated serving or bowl of Vietnamese shredded salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 44,
+      "recipe_id": 45,
+      "slug": "canh_ga_ca_chua",
+      "name_vi": "Canh gà cà chua",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese soup bowl"
+      ],
+      "bing_queries": [
+        "món Canh gà cà chua cách làm",
+        "Canh gà cà chua ngon",
+        "Vietnamese soup bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese soup bowl",
+        "a plated serving or bowl of Vietnamese soup bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 45,
+      "recipe_id": 46,
+      "slug": "bun_tron_ca_hoi_healthy",
+      "name_vi": "Bún trộn cá hồi healthy",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese mixed rice vermicelli bowl"
+      ],
+      "openverse_queries": [
+        "Vietnamese mixed rice vermicelli bowl"
+      ],
+      "bing_queries": [
+        "món Bún trộn cá hồi healthy cách làm",
+        "Bún trộn cá hồi healthy ngon",
+        "Vietnamese mixed rice vermicelli bowl plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese mixed rice vermicelli bowl",
+        "a plated serving or bowl of Vietnamese mixed rice vermicelli bowl ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 46,
+      "recipe_id": 47,
+      "slug": "dau_phu_sot_mam_tom_sa",
+      "name_vi": "Đậu phụ sốt mắm tôm sả",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Đậu phụ sốt mắm tôm sả cách làm",
+        "Đậu phụ sốt mắm tôm sả ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 47,
+      "recipe_id": 48,
+      "slug": "bo_sot_tieu_ca_rot",
+      "name_vi": "Bò sốt tiêu cà rốt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese main course dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese main course dish"
+      ],
+      "bing_queries": [
+        "món Bò sốt tiêu cà rốt cách làm",
+        "Bò sốt tiêu cà rốt ngon",
+        "Vietnamese main course dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese main course dish",
+        "a plated serving or bowl of Vietnamese main course dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 48,
+      "recipe_id": 49,
+      "slug": "trung_xao_tong_hop",
+      "name_vi": "Trứng xào tổng hợp",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese side dish"
+      ],
+      "openverse_queries": [
+        "Vietnamese side dish"
+      ],
+      "bing_queries": [
+        "món Trứng xào tổng hợp cách làm",
+        "Trứng xào tổng hợp ngon",
+        "Vietnamese side dish plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese side dish",
+        "a plated serving or bowl of Vietnamese side dish ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 49,
+      "recipe_id": 50,
+      "slug": "nuoc_thanh_loc_chanh_sa_gung",
+      "name_vi": "Nước thanh lọc chanh sả gừng",
+      "dish_type": "DRINK",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "lemon lemongrass ginger detox drink"
+      ],
+      "openverse_queries": [
+        "lemon lemongrass ginger detox drink"
+      ],
+      "bing_queries": [
+        "món Nước thanh lọc chanh sả gừng cách làm",
+        "Nước thanh lọc chanh sả gừng ngon",
+        "lemon lemongrass ginger detox drink plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese beverage drink glass, specifically lemon lemongrass ginger detox drink",
+        "a plated serving or bowl of lemon lemongrass ginger detox drink ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 50,
+      "recipe_id": 51,
+      "slug": "ca_kho_gung",
+      "name_vi": "Cá kho gừng",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese braised fish with ginger"
+      ],
+      "openverse_queries": [
+        "Vietnamese braised fish with ginger"
+      ],
+      "bing_queries": [
+        "món Cá kho gừng cách làm",
+        "Cá kho gừng ngon",
+        "Vietnamese braised fish with ginger plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese braised fish with ginger",
+        "a plated serving or bowl of Vietnamese braised fish with ginger ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 51,
+      "recipe_id": 52,
+      "slug": "pho_bo_tai_chin_thanh_ngot",
+      "name_vi": "Phở bò tái chín thanh ngọt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese beef pho noodle soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese beef pho noodle soup"
+      ],
+      "bing_queries": [
+        "món Phở bò tái chín thanh ngọt cách làm",
+        "Phở bò tái chín thanh ngọt ngon",
+        "Vietnamese beef pho noodle soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese beef pho noodle soup",
+        "a plated serving or bowl of Vietnamese beef pho noodle soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 52,
+      "recipe_id": 53,
+      "slug": "suon_non_ram_man_ngot",
+      "name_vi": "Sườn non ram mặn ngọt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese caramelized glazed pork ribs"
+      ],
+      "openverse_queries": [
+        "Vietnamese caramelized glazed pork ribs"
+      ],
+      "bing_queries": [
+        "món Sườn non ram mặn ngọt cách làm",
+        "Sườn non ram mặn ngọt ngon",
+        "Vietnamese caramelized glazed pork ribs plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese caramelized glazed pork ribs",
+        "a plated serving or bowl of Vietnamese caramelized glazed pork ribs ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 53,
+      "recipe_id": 54,
+      "slug": "thit_kho_tau_trung_cut",
+      "name_vi": "Thịt kho tàu trứng cút",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "thit kho tau Vietnamese braised pork belly with quail eggs"
+      ],
+      "openverse_queries": [
+        "thit kho tau Vietnamese braised pork belly with quail eggs"
+      ],
+      "bing_queries": [
+        "món Thịt kho tàu trứng cút cách làm",
+        "Thịt kho tàu trứng cút ngon",
+        "thit kho tau Vietnamese braised pork belly with quail eggs plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically thit kho tau Vietnamese braised pork belly with quail eggs",
+        "a plated serving or bowl of thit kho tau Vietnamese braised pork belly with quail eggs ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 54,
+      "recipe_id": 55,
+      "slug": "ca_loc_kho_tieu_toi_ot",
+      "name_vi": "Cá lóc kho tiêu tỏi ớt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese braised snakehead fish in claypot"
+      ],
+      "openverse_queries": [
+        "Vietnamese braised snakehead fish in claypot"
+      ],
+      "bing_queries": [
+        "món Cá lóc kho tiêu tỏi ớt cách làm",
+        "Cá lóc kho tiêu tỏi ớt ngon",
+        "Vietnamese braised snakehead fish in claypot plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese braised snakehead fish in claypot",
+        "a plated serving or bowl of Vietnamese braised snakehead fish in claypot ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 55,
+      "recipe_id": 56,
+      "slug": "tom_su_rim_man_ngot",
+      "name_vi": "Tôm sú rim mặn ngọt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese caramelized glazed shrimp"
+      ],
+      "openverse_queries": [
+        "Vietnamese caramelized glazed shrimp"
+      ],
+      "bing_queries": [
+        "món Tôm sú rim mặn ngọt cách làm",
+        "Tôm sú rim mặn ngọt ngon",
+        "Vietnamese caramelized glazed shrimp plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese caramelized glazed shrimp",
+        "a plated serving or bowl of Vietnamese caramelized glazed shrimp ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 56,
+      "recipe_id": 57,
+      "slug": "ga_xao_nam_huong_cai_ngot",
+      "name_vi": "Gà xào nấm hương cải ngọt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "stir-fried chicken with shiitake mushrooms"
+      ],
+      "openverse_queries": [
+        "stir-fried chicken with shiitake mushrooms"
+      ],
+      "bing_queries": [
+        "món Gà xào nấm hương cải ngọt cách làm",
+        "Gà xào nấm hương cải ngọt ngon",
+        "stir-fried chicken with shiitake mushrooms plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically stir-fried chicken with shiitake mushrooms",
+        "a plated serving or bowl of stir-fried chicken with shiitake mushrooms ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 57,
+      "recipe_id": 58,
+      "slug": "muc_xao_can_tay_ca_rot",
+      "name_vi": "Mực xào cần tây cà rốt",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "stir-fried squid with celery and carrots"
+      ],
+      "openverse_queries": [
+        "stir-fried squid with celery and carrots"
+      ],
+      "bing_queries": [
+        "món Mực xào cần tây cà rốt cách làm",
+        "Mực xào cần tây cà rốt ngon",
+        "stir-fried squid with celery and carrots plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically stir-fried squid with celery and carrots",
+        "a plated serving or bowl of stir-fried squid with celery and carrots ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 58,
+      "recipe_id": 59,
+      "slug": "mien_xao_tom_muc_hai_san",
+      "name_vi": "Miến xào tôm mực hải sản",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese stir-fried glass noodles seafood"
+      ],
+      "openverse_queries": [
+        "Vietnamese stir-fried glass noodles seafood"
+      ],
+      "bing_queries": [
+        "món Miến xào tôm mực hải sản cách làm",
+        "Miến xào tôm mực hải sản ngon",
+        "Vietnamese stir-fried glass noodles seafood plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese stir-fried glass noodles seafood",
+        "a plated serving or bowl of Vietnamese stir-fried glass noodles seafood ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 59,
+      "recipe_id": 60,
+      "slug": "com_chien_trung_cha_lua_dau_co_ve",
+      "name_vi": "Cơm chiên trứng chả lụa đậu cô ve",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese fried rice with egg"
+      ],
+      "openverse_queries": [
+        "Vietnamese fried rice with egg"
+      ],
+      "bing_queries": [
+        "món Cơm chiên trứng chả lụa đậu cô ve cách làm",
+        "Cơm chiên trứng chả lụa đậu cô ve ngon",
+        "Vietnamese fried rice with egg plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese fried rice with egg",
+        "a plated serving or bowl of Vietnamese fried rice with egg ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 60,
+      "recipe_id": 61,
+      "slug": "thit_vien_sot_ca_chua_nam_rom",
+      "name_vi": "Thịt viên sốt cà chua nấm rơm",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese meatballs in tomato sauce"
+      ],
+      "openverse_queries": [
+        "Vietnamese meatballs in tomato sauce"
+      ],
+      "bing_queries": [
+        "món Thịt viên sốt cà chua nấm rơm cách làm",
+        "Thịt viên sốt cà chua nấm rơm ngon",
+        "Vietnamese meatballs in tomato sauce plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically Vietnamese meatballs in tomato sauce",
+        "a plated serving or bowl of Vietnamese meatballs in tomato sauce ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 61,
+      "recipe_id": 62,
+      "slug": "uc_ga_nuong_mat_ong_chanh_sa",
+      "name_vi": "Ức gà nướng mật ong chanh sả",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "honey lemon lemongrass grilled chicken breast"
+      ],
+      "openverse_queries": [
+        "honey lemon lemongrass grilled chicken breast"
+      ],
+      "bing_queries": [
+        "món Ức gà nướng mật ong chanh sả cách làm",
+        "Ức gà nướng mật ong chanh sả ngon",
+        "honey lemon lemongrass grilled chicken breast plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically honey lemon lemongrass grilled chicken breast",
+        "a plated serving or bowl of honey lemon lemongrass grilled chicken breast ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 62,
+      "recipe_id": 63,
+      "slug": "ca_basa_ap_chao_sot_nghe_thi_la",
+      "name_vi": "Cá basa áp chảo sốt nghệ thì là",
+      "dish_type": "MAIN_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "pan-seared basa fish fillet turmeric dill"
+      ],
+      "openverse_queries": [
+        "pan-seared basa fish fillet turmeric dill"
+      ],
+      "bing_queries": [
+        "món Cá basa áp chảo sốt nghệ thì là cách làm",
+        "Cá basa áp chảo sốt nghệ thì là ngon",
+        "pan-seared basa fish fillet turmeric dill plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese main course dish, specifically pan-seared basa fish fillet turmeric dill",
+        "a plated serving or bowl of pan-seared basa fish fillet turmeric dill ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 63,
+      "recipe_id": 64,
+      "slug": "canh_chua_ngheu_ca_chua_thom_ngot",
+      "name_vi": "Canh chua nghêu cà chua thơm ngọt",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese sour clam tomato pineapple soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese sour clam tomato pineapple soup"
+      ],
+      "bing_queries": [
+        "món Canh chua nghêu cà chua thơm ngọt cách làm",
+        "Canh chua nghêu cà chua thơm ngọt ngon",
+        "Vietnamese sour clam tomato pineapple soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese sour clam tomato pineapple soup",
+        "a plated serving or bowl of Vietnamese sour clam tomato pineapple soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 64,
+      "recipe_id": 65,
+      "slug": "canh_rau_ngot_thit_heo_bam",
+      "name_vi": "Canh rau ngót thịt heo băm",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese star gooseberry soup with minced pork"
+      ],
+      "openverse_queries": [
+        "Vietnamese star gooseberry soup with minced pork"
+      ],
+      "bing_queries": [
+        "món Canh rau ngót thịt heo băm cách làm",
+        "Canh rau ngót thịt heo băm ngon",
+        "Vietnamese star gooseberry soup with minced pork plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese star gooseberry soup with minced pork",
+        "a plated serving or bowl of Vietnamese star gooseberry soup with minced pork ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 65,
+      "recipe_id": 66,
+      "slug": "canh_bau_nau_tom_tuoi",
+      "name_vi": "Canh bầu nấu tôm tươi",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese bottle gourd soup with shrimp"
+      ],
+      "openverse_queries": [
+        "Vietnamese bottle gourd soup with shrimp"
+      ],
+      "bing_queries": [
+        "món Canh bầu nấu tôm tươi cách làm",
+        "Canh bầu nấu tôm tươi ngon",
+        "Vietnamese bottle gourd soup with shrimp plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese bottle gourd soup with shrimp",
+        "a plated serving or bowl of Vietnamese bottle gourd soup with shrimp ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 66,
+      "recipe_id": 67,
+      "slug": "canh_bi_do_dau_phong_thit_bam",
+      "name_vi": "Canh bí đỏ đậu phộng thịt băm",
+      "dish_type": "SOUP",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese pumpkin peanut pork soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese pumpkin peanut pork soup"
+      ],
+      "bing_queries": [
+        "món Canh bí đỏ đậu phộng thịt băm cách làm",
+        "Canh bí đỏ đậu phộng thịt băm ngon",
+        "Vietnamese pumpkin peanut pork soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese soup bowl, specifically Vietnamese pumpkin peanut pork soup",
+        "a plated serving or bowl of Vietnamese pumpkin peanut pork soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 67,
+      "recipe_id": 68,
+      "slug": "rau_muong_xao_toi_gion_xanh",
+      "name_vi": "Rau muống xào tỏi giòn xanh",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese stir-fried morning glory with garlic"
+      ],
+      "openverse_queries": [
+        "Vietnamese stir-fried morning glory with garlic"
+      ],
+      "bing_queries": [
+        "món Rau muống xào tỏi giòn xanh cách làm",
+        "Rau muống xào tỏi giòn xanh ngon",
+        "Vietnamese stir-fried morning glory with garlic plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically Vietnamese stir-fried morning glory with garlic",
+        "a plated serving or bowl of Vietnamese stir-fried morning glory with garlic ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 68,
+      "recipe_id": 69,
+      "slug": "cai_thia_xao_nam_dong_co_dau_hao",
+      "name_vi": "Cải thìa xào nấm đông cô dầu hào",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "bok choy stir-fried with shiitake mushrooms oyster sauce"
+      ],
+      "openverse_queries": [
+        "bok choy stir-fried with shiitake mushrooms oyster sauce"
+      ],
+      "bing_queries": [
+        "món Cải thìa xào nấm đông cô dầu hào cách làm",
+        "Cải thìa xào nấm đông cô dầu hào ngon",
+        "bok choy stir-fried with shiitake mushrooms oyster sauce plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically bok choy stir-fried with shiitake mushrooms oyster sauce",
+        "a plated serving or bowl of bok choy stir-fried with shiitake mushrooms oyster sauce ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 69,
+      "recipe_id": 70,
+      "slug": "dau_hu_non_hap_trung_thit_bam",
+      "name_vi": "Đậu hũ non hấp trứng thịt băm",
+      "dish_type": "SIDE_DISH",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "steamed silken tofu with egg and minced pork"
+      ],
+      "openverse_queries": [
+        "steamed silken tofu with egg and minced pork"
+      ],
+      "bing_queries": [
+        "món Đậu hũ non hấp trứng thịt băm cách làm",
+        "Đậu hũ non hấp trứng thịt băm ngon",
+        "steamed silken tofu with egg and minced pork plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese side dish, specifically steamed silken tofu with egg and minced pork",
+        "a plated serving or bowl of steamed silken tofu with egg and minced pork ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 70,
+      "recipe_id": 71,
+      "slug": "goi_xoai_xanh_tom_kho_gion_ngot",
+      "name_vi": "Gỏi xoài xanh tôm khô giòn ngọt",
+      "dish_type": "APPETIZER",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese green mango salad with dried shrimp"
+      ],
+      "openverse_queries": [
+        "Vietnamese green mango salad with dried shrimp"
+      ],
+      "bing_queries": [
+        "món Gỏi xoài xanh tôm khô giòn ngọt cách làm",
+        "Gỏi xoài xanh tôm khô giòn ngọt ngon",
+        "Vietnamese green mango salad with dried shrimp plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese salad appetizer, specifically Vietnamese green mango salad with dried shrimp",
+        "a plated serving or bowl of Vietnamese green mango salad with dried shrimp ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 71,
+      "recipe_id": 72,
+      "slug": "salad_uc_ga_bo_dau_giam_healthy",
+      "name_vi": "Salad ức gà bơ dầu giấm healthy",
+      "dish_type": "APPETIZER",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "chicken breast avocado salad"
+      ],
+      "openverse_queries": [
+        "chicken breast avocado salad"
+      ],
+      "bing_queries": [
+        "món Salad ức gà bơ dầu giấm healthy cách làm",
+        "Salad ức gà bơ dầu giấm healthy ngon",
+        "chicken breast avocado salad plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese salad appetizer, specifically chicken breast avocado salad",
+        "a plated serving or bowl of chicken breast avocado salad ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 72,
+      "recipe_id": 73,
+      "slug": "tra_chanh_sa_mat_ong_giai_nhiet",
+      "name_vi": "Trà chanh sả mật ong giải nhiệt",
+      "dish_type": "DRINK",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "iced lemongrass lime honey tea"
+      ],
+      "openverse_queries": [
+        "iced lemongrass lime honey tea"
+      ],
+      "bing_queries": [
+        "món Trà chanh sả mật ong giải nhiệt cách làm",
+        "Trà chanh sả mật ong giải nhiệt ngon",
+        "iced lemongrass lime honey tea plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese beverage drink glass, specifically iced lemongrass lime honey tea",
+        "a plated serving or bowl of iced lemongrass lime honey tea ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 73,
+      "recipe_id": 74,
+      "slug": "sua_chua_trai_cay_hat_chia",
+      "name_vi": "Sữa chua trái cây hạt chia",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "fruit yogurt bowl with chia seeds"
+      ],
+      "openverse_queries": [
+        "fruit yogurt bowl with chia seeds"
+      ],
+      "bing_queries": [
+        "món Sữa chua trái cây hạt chia cách làm",
+        "Sữa chua trái cây hạt chia ngon",
+        "fruit yogurt bowl with chia seeds plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically fruit yogurt bowl with chia seeds",
+        "a plated serving or bowl of fruit yogurt bowl with chia seeds ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 74,
+      "recipe_id": 75,
+      "slug": "banh_chuoi_yen_mach_ap_chao",
+      "name_vi": "Bánh chuối yến mạch áp chảo",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "oatmeal banana pancake"
+      ],
+      "openverse_queries": [
+        "oatmeal banana pancake"
+      ],
+      "bing_queries": [
+        "món Bánh chuối yến mạch áp chảo cách làm",
+        "Bánh chuối yến mạch áp chảo ngon",
+        "oatmeal banana pancake plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically oatmeal banana pancake",
+        "a plated serving or bowl of oatmeal banana pancake ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 75,
+      "recipe_id": 76,
+      "slug": "che_dau_xanh_hat_sen_thanh_mat",
+      "name_vi": "Chè đậu xanh hạt sen thanh mát",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese mung bean lotus seed sweet soup"
+      ],
+      "openverse_queries": [
+        "Vietnamese mung bean lotus seed sweet soup"
+      ],
+      "bing_queries": [
+        "món Chè đậu xanh hạt sen thanh mát cách làm",
+        "Chè đậu xanh hạt sen thanh mát ngon",
+        "Vietnamese mung bean lotus seed sweet soup plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically Vietnamese mung bean lotus seed sweet soup",
+        "a plated serving or bowl of Vietnamese mung bean lotus seed sweet soup ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 76,
+      "recipe_id": 77,
+      "slug": "che_ngo_nuoc_cot_dua_deo_thom",
+      "name_vi": "Chè ngô nước cốt dừa dẻo thơm",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese sweet corn coconut pudding"
+      ],
+      "openverse_queries": [
+        "Vietnamese sweet corn coconut pudding"
+      ],
+      "bing_queries": [
+        "món Chè ngô nước cốt dừa dẻo thơm cách làm",
+        "Chè ngô nước cốt dừa dẻo thơm ngon",
+        "Vietnamese sweet corn coconut pudding plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically Vietnamese sweet corn coconut pudding",
+        "a plated serving or bowl of Vietnamese sweet corn coconut pudding ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 77,
+      "recipe_id": 78,
+      "slug": "sinh_to_bo_xoai_sua_chua",
+      "name_vi": "Sinh tố bơ xoài sữa chua",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "avocado mango yogurt smoothie"
+      ],
+      "openverse_queries": [
+        "avocado mango yogurt smoothie"
+      ],
+      "bing_queries": [
+        "món Sinh tố bơ xoài sữa chua cách làm",
+        "Sinh tố bơ xoài sữa chua ngon",
+        "avocado mango yogurt smoothie plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically avocado mango yogurt smoothie",
+        "a plated serving or bowl of avocado mango yogurt smoothie ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 78,
+      "recipe_id": 79,
+      "slug": "tao_ap_chao_mat_ong_bot_que",
+      "name_vi": "Táo áp chảo mật ong bột quế",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "pan-seared cinnamon honey apples"
+      ],
+      "openverse_queries": [
+        "pan-seared cinnamon honey apples"
+      ],
+      "bing_queries": [
+        "món Táo áp chảo mật ong bột quế cách làm",
+        "Táo áp chảo mật ong bột quế ngon",
+        "pan-seared cinnamon honey apples plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically pan-seared cinnamon honey apples",
+        "a plated serving or bowl of pan-seared cinnamon honey apples ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 79,
+      "recipe_id": 80,
+      "slug": "thanh_long_sua_chua_hat_dieu_gion",
+      "name_vi": "Thanh long sữa chua hạt điều giòn",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "dragon fruit yogurt bowl with cashews"
+      ],
+      "openverse_queries": [
+        "dragon fruit yogurt bowl with cashews"
+      ],
+      "bing_queries": [
+        "món Thanh long sữa chua hạt điều giòn cách làm",
+        "Thanh long sữa chua hạt điều giòn ngon",
+        "dragon fruit yogurt bowl with cashews plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically dragon fruit yogurt bowl with cashews",
+        "a plated serving or bowl of dragon fruit yogurt bowl with cashews ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    },
+    {
+      "id": 80,
+      "recipe_id": 81,
+      "slug": "che_dau_do_nuoc_cot_dua",
+      "name_vi": "Chè đậu đỏ nước cốt dừa",
+      "dish_type": "DESSERT",
+      "openimages_classes": [],
+      "wikimedia_queries": [
+        "Vietnamese red bean sweet soup with coconut milk"
+      ],
+      "openverse_queries": [
+        "Vietnamese red bean sweet soup with coconut milk"
+      ],
+      "bing_queries": [
+        "món Chè đậu đỏ nước cốt dừa cách làm",
+        "Chè đậu đỏ nước cốt dừa ngon",
+        "Vietnamese red bean sweet soup with coconut milk plated food photo"
+      ],
+      "clip_prompts": [
+        "a photo of a prepared Vietnamese sweet dessert, specifically Vietnamese red bean sweet soup with coconut milk",
+        "a plated serving or bowl of Vietnamese red bean sweet soup with coconut milk ready to eat"
+      ],
+      "negative_prompts": [
+        "uncooked raw meat, raw vegetables, or raw ingredients on a cutting board before cooking",
+        "text recipe card, screenshot, diagram, or empty plate"
+      ]
+    }
+  ]
+}
