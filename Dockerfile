@@ -2,9 +2,10 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# ffmpeg cho /detect/voice (pydub), libglib2.0-0 cho OpenCV
+# ffmpeg & flac cho /detect/voice (pydub + SpeechRecognition), libglib2.0-0 cho OpenCV
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ffmpeg \
+    flac \
     libglib2.0-0 \
     libsm6 \
     libxext6 \
